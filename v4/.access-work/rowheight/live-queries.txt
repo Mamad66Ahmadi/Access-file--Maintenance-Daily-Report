@@ -1,0 +1,38 @@
+﻿=== ~sq_cReport Entry~sq_ccboDepartment
+SELECT DepartmentID, DepartmentName
+FROM Departments
+ORDER BY DepartmentName;
+
+=== ~sq_cReport Entry~sq_ccboProject
+SELECT ProjectID, ProjectName
+FROM Projects
+ORDER BY ProjectName;
+
+=== ~sq_cReports~sq_ccboDepartment
+SELECT DepartmentID, DepartmentName
+FROM Departments
+ORDER BY DepartmentName;
+
+=== ~sq_cReports~sq_ccboPriority
+SELECT PriorityID, PriorityName
+FROM Priority
+ORDER BY PriorityID;
+
+=== ~sq_fDepartments
+SELECT DISTINCTROW *
+FROM Departments;
+
+=== ~sq_fProjects
+SELECT DISTINCTROW *
+FROM Projects;
+
+=== qryDailyReportGrid
+SELECT R.ReportID, R.ReportDate, JalaliDate(R.ReportDate) AS JalaliDate, R.LocationTag, R.DepartmentID, D.DepartmentName, R.Description, Left(Nz(R.Description,''),255) AS DescriptionSort, P.ProjectName, R.ActualStart, R.PriorityID, T.PriorityName, R.Progress, R.ActionList, R.WorkOrderNumber, R.PermitNumber
+FROM ((DailyReports AS R INNER JOIN Departments AS D ON R.DepartmentID = D.DepartmentID) LEFT JOIN Projects AS P ON R.ProjectID = P.ProjectID) LEFT JOIN Priority AS T ON R.PriorityID = T.PriorityID;
+
+=== qryDailyReportPage
+SELECT TOP 50 *
+FROM qryDailyReportGrid
+WHERE [ReportDate]>=#11/02/2026# AND [ReportDate]<#12/02/2026#
+ORDER BY [ReportDate] DESC , [ReportID] DESC;
+

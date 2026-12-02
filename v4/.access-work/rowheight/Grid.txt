@@ -1,0 +1,1522 @@
+﻿Version =21
+VersionRequired =20
+PublishOption =1
+Checksum =-1673682346
+Begin Form
+    RecordSelectors = NotDefault
+    AutoCenter = NotDefault
+    NavigationButtons = NotDefault
+    AllowDeletions = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowEdits = NotDefault
+    AllowDesignChanges = NotDefault
+    Orientation =1
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridX =24
+    GridY =24
+    Width =28500
+    RowHeight =660
+    DatasheetFontHeight =11
+    ItemSuffix =44
+    Right =13560
+    Bottom =5130
+    DatasheetForeColor =4929318
+    DatasheetGridlinesColor =15392982
+    RecSrcDt = Begin
+        0xd24b158b6da1e640
+    End
+    GUID = Begin
+        0x2c81ff74a27c094e95ab40a0ca8064a3
+    End
+    NameMap = Begin
+        0x0acc0e55000000005e847bdf13c2004f9935a7c33d9d755900000000e2a5e9c8 ,
+        0xb1a2e64000000000000000007100720079004400610069006c00790052006500 ,
+        0x70006f007200740050006100670065000000000000005672df00902f694f9f1b ,
+        0xdbc05ebd2feb070000005e847bdf13c2004f9935a7c33d9d7559520065007000 ,
+        0x6f007200740049004400000000000000336475f23f9d8d4db1f197579b2d17be ,
+        0x070000005e847bdf13c2004f9935a7c33d9d75595200650070006f0072007400 ,
+        0x44006100740065000000000000003b8fe4255ca5c0438886804ea85c26f70700 ,
+        0x00005e847bdf13c2004f9935a7c33d9d755957006f0072006b004f0072006400 ,
+        0x650072004e0075006d006200650072000000000000008de87274645013428e32 ,
+        0x932427f5195f070000005e847bdf13c2004f9935a7c33d9d7559500065007200 ,
+        0x6d00690074004e0075006d00620065007200000000000000b514f9bdaafcb744 ,
+        0x9bbe540e097ee852070000005e847bdf13c2004f9935a7c33d9d75594c006f00 ,
+        0x63006100740069006f006e00540061006700000000000000aa3084a020f00a44 ,
+        0xa0f48731a4e74771070000005e847bdf13c2004f9935a7c33d9d755944006500 ,
+        0x70006100720074006d0065006e0074004e0061006d006500000000000000721c ,
+        0xb0629ce818429a37750b9caa2007070000005e847bdf13c2004f9935a7c33d9d ,
+        0x75594400650070006100720074006d0065006e00740049004400000000000000 ,
+        0x6c2326f0e1ff4444987c152ed0ac36f6070000005e847bdf13c2004f9935a7c3 ,
+        0x3d9d7559500072006f006a006500630074004e0061006d006500000000000000 ,
+        0x89e5dd7d8c1c084fa2894d3d3d948451070000005e847bdf13c2004f9935a7c3 ,
+        0x3d9d7559410063007400750061006c0053007400610072007400000000000000 ,
+        0x4e3b0abb51df8a42a525eb012584aaf0070000005e847bdf13c2004f9935a7c3 ,
+        0x3d9d75594400650073006300720069007000740069006f006e00000000000000 ,
+        0x20b594eb979f7241be6e3953aed75860070000005e847bdf13c2004f9935a7c3 ,
+        0x3d9d75594400650073006300720069007000740069006f006e0053006f007200 ,
+        0x7400000000000000e08500d3d0cb0d48b0975ee032536c31070000005e847bdf ,
+        0x13c2004f9935a7c33d9d75594a0061006c0061006c0069004400610074006500 ,
+        0x0000000000000d18826d7e966f49b616f0133a28bfab070000005e847bdf13c2 ,
+        0x004f9935a7c33d9d75595000720069006f0072006900740079004e0061006d00 ,
+        0x65000000000000007681e2d11d7f1947a6f230f5b4004c2d070000005e847bdf ,
+        0x13c2004f9935a7c33d9d7559500072006f006700720065007300730000000000 ,
+        0x0000db56502e5f09dc4786cbe7eac4514f85070000005e847bdf13c2004f9935 ,
+        0xa7c33d9d755941006300740069006f006e004c00690073007400000000000000 ,
+        0x000000000000000000000000000000000c000000050000000000000000000000 ,
+        0x000000000000
+    End
+    RecordSource ="qryDailyReportPage"
+    Caption ="Daily report rows"
+    DatasheetFontName ="Tahoma"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16446961
+    DatasheetGridlinesColor12 =15392982
+    DatasheetForeColor12 =4929318
+    FitToScreen =1
+    AlternateBackShade =95.0
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =178
+            FontSize =11
+            BorderColor =8355711
+            ForeColor =6710886
+            FontName ="Calibri"
+            GridlineColor =10921638
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =60.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            FontSize =11
+            FontWeight =400
+            ForeColor =4210752
+            FontName ="Calibri"
+            GridlineColor =10921638
+            HorizontalAnchor =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackColor =14461583
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderColor =14461583
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverColor =15189940
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedColor =9917743
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeColor =4210752
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeColor =4210752
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =10921638
+            GridlineColor =10921638
+            HorizontalAnchor =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            TextFontCharSet =178
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            BorderColor =10921638
+            ForeColor =4210752
+            FontName ="Calibri"
+            AsianLineBreak =1
+            GridlineColor =10921638
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =440
+            BackColor =5651494
+            Name ="GridHeader"
+            GUID = Begin
+                0xf4c0026ffd812e4caaa88325e825f20c
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =27690
+                    Top =80
+                    Width =750
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label30"
+                    Caption ="ID"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x6c2b6741d400dd4da87d8d048f992ffe
+                    End
+                    LayoutCachedLeft =27690
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =28440
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =95
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =26190
+                    Top =80
+                    Width =1500
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label31"
+                    Caption ="Date"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x373c11f1a3ee8643959425928af82183
+                    End
+                    LayoutCachedLeft =26190
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =27690
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =95
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =24630
+                    Top =80
+                    Width =1560
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label32"
+                    Caption ="Jalali date"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x97d44f98e049654cba932fd958a74752
+                    End
+                    LayoutCachedLeft =24630
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =26190
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =95
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =22500
+                    Top =80
+                    Width =2130
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label33"
+                    Caption ="Location tag"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x7f4add7bf767dd45a45322344b327ede
+                    End
+                    LayoutCachedLeft =22500
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =24630
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =87
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =20620
+                    Top =80
+                    Width =1880
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label34"
+                    Caption ="Department"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x6efa8e745c2e3f4e8f186d02b66b235c
+                    End
+                    LayoutCachedLeft =20620
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =22500
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =14820
+                    Top =80
+                    Width =3750
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label35"
+                    Caption ="Description / شرح"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x4b529a3a02861c47ade02f50f0411662
+                    End
+                    LayoutCachedLeft =14820
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =18570
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =95
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =12920
+                    Top =80
+                    Width =1900
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label36"
+                    Caption ="Project"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x33c855f51a41774b987d5df7b3133205
+                    End
+                    LayoutCachedLeft =12920
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =14820
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =95
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =10720
+                    Top =80
+                    Width =2200
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label37"
+                    Caption ="Actual start"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x680a10a5c916f242baa8ab903b8afe1c
+                    End
+                    LayoutCachedLeft =10720
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =12920
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =95
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =9320
+                    Top =80
+                    Width =1400
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label38"
+                    Caption ="Priority"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x01ff414386ab0843b6a719123189894c
+                    End
+                    LayoutCachedLeft =9320
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =10720
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =95
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =8000
+                    Top =80
+                    Width =1320
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label39"
+                    Caption ="Progress %"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xe06aa073f3b03842b5a5293e4b56cd76
+                    End
+                    LayoutCachedLeft =8000
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =9320
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =95
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =6650
+                    Top =80
+                    Width =1350
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label40"
+                    Caption ="Action list"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x368889b57ec96c4cb6f248048f3742dd
+                    End
+                    LayoutCachedLeft =6650
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =8000
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =95
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =5130
+                    Top =80
+                    Width =1520
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label41"
+                    Caption ="WO no."
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x69445e9e8045d444adae54342e89e478
+                    End
+                    LayoutCachedLeft =5130
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =6650
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =87
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =3630
+                    Top =80
+                    Width =1500
+                    Height =300
+                    FontSize =10
+                    FontWeight =700
+                    ForeColor =16777215
+                    Name ="Label42"
+                    Caption ="Permit no."
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xc08d973506c0f54bb42bec45751298de
+                    End
+                    LayoutCachedLeft =3630
+                    LayoutCachedTop =80
+                    LayoutCachedWidth =5130
+                    LayoutCachedHeight =380
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =18600
+                    Top =45
+                    Width =1960
+                    Height =350
+                    FontSize =9
+                    Name ="cmdRowHeight"
+                    Caption ="Expand rows"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Switch between compact and expanded descriptions"
+                    GUID = Begin
+                        0xe11c7045dec49b4fb661f44264333b2e
+                    End
+
+                    LayoutCachedLeft =18600
+                    LayoutCachedTop =45
+                    LayoutCachedWidth =20560
+                    LayoutCachedHeight =395
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+            End
+        End
+        Begin Section
+            Height =760
+            Name ="Detail"
+            GUID = Begin
+                0xcee8e58b68abbc44a50b6240ecdef809
+            End
+            AlternateBackColor =16446961
+            AlternateBackShade =95.0
+            Begin
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =27725
+                    Top =140
+                    Width =680
+                    Height =380
+                    ColumnWidth =750
+                    ColumnOrder =0
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    BorderColor =14475734
+                    ForeColor =4929318
+                    Name ="colReportID"
+                    ControlSource ="ReportID"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    GUID = Begin
+                        0xfad265706a18554ab1e98c9418808a67
+                    End
+
+                    LayoutCachedLeft =27725
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =28405
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =93
+                            TextAlign =2
+                            Left =1230
+                            Width =100
+                            Height =100
+                            Name ="Label1"
+                            Caption ="ID"
+                            GUID = Begin
+                                0xa8e0a3d82996464f9f616a0775dbbba6
+                            End
+                            LayoutCachedLeft =1230
+                            LayoutCachedWidth =1330
+                            LayoutCachedHeight =100
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =26225
+                    Top =140
+                    Width =1430
+                    Height =380
+                    ColumnWidth =1500
+                    ColumnOrder =1
+                    TabIndex =1
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    BorderColor =14475734
+                    ForeColor =4929318
+                    Name ="colReportDate"
+                    ControlSource ="ReportDate"
+                    Format ="yyyy-mm-dd"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    GUID = Begin
+                        0xd618f6f7f906be4db2fcefc9b68a6d27
+                    End
+
+                    LayoutCachedLeft =26225
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =27655
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =223
+                            TextAlign =2
+                            Left =1230
+                            Width =100
+                            Height =100
+                            Name ="Label3"
+                            Caption ="Date"
+                            GUID = Begin
+                                0x3fbc89f5529e39468d7798cff51c912a
+                            End
+                            LayoutCachedLeft =1230
+                            LayoutCachedWidth =1330
+                            LayoutCachedHeight =100
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =5165
+                    Top =140
+                    Width =1450
+                    Height =380
+                    ColumnWidth =1700
+                    ColumnOrder =11
+                    TabIndex =2
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    BorderColor =14475734
+                    ForeColor =4929318
+                    Name ="colWorkOrderNumber"
+                    ControlSource ="WorkOrderNumber"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    GUID = Begin
+                        0xf55817da362a614f87b8bf2d17f1fcc9
+                    End
+
+                    LayoutCachedLeft =5165
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =6615
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =93
+                            TextAlign =2
+                            TextFontFamily =18
+                            Left =3630
+                            Width =100
+                            Height =100
+                            Name ="Label5"
+                            Caption ="WO no."
+                            FontName ="Times New Roman"
+                            GUID = Begin
+                                0x424bd9f9afe8d74b9f62a2cd4273e2c6
+                            End
+                            LayoutCachedLeft =3630
+                            LayoutCachedWidth =3730
+                            LayoutCachedHeight =100
+                            ThemeFontIndex =-1
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =3665
+                    Top =140
+                    Width =1430
+                    Height =380
+                    ColumnWidth =1500
+                    ColumnOrder =12
+                    TabIndex =3
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    BorderColor =14475734
+                    ForeColor =4929318
+                    Name ="colPermitNumber"
+                    ControlSource ="PermitNumber"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    GUID = Begin
+                        0xd031d115bb6593449c7732a0132ef5ff
+                    End
+
+                    LayoutCachedLeft =3665
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =5095
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =223
+                            TextAlign =2
+                            TextFontFamily =18
+                            Left =3630
+                            Width =100
+                            Height =100
+                            Name ="Label7"
+                            Caption ="Permit no."
+                            FontName ="Times New Roman"
+                            GUID = Begin
+                                0x8c63f2a170eb444685c14318d891ff33
+                            End
+                            LayoutCachedLeft =3630
+                            LayoutCachedWidth =3730
+                            LayoutCachedHeight =100
+                            ThemeFontIndex =-1
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =22535
+                    Top =140
+                    Width =2060
+                    Height =380
+                    ColumnWidth =1900
+                    ColumnOrder =3
+                    TabIndex =4
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    BorderColor =14475734
+                    ForeColor =4929318
+                    Name ="colLocationTag"
+                    ControlSource ="LocationTag"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    GUID = Begin
+                        0xd7622c1e19822948a3b58ad671771c86
+                    End
+
+                    LayoutCachedLeft =22535
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =24595
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =223
+                            TextFontCharSet =0
+                            TextAlign =2
+                            Left =1230
+                            Width =100
+                            Height =100
+                            FontWeight =700
+                            Name ="Label9"
+                            Caption ="Location tag"
+                            GUID = Begin
+                                0xdc747f3fbc49b249ad5deae8cf79eef2
+                            End
+                            LayoutCachedLeft =1230
+                            LayoutCachedWidth =1330
+                            LayoutCachedHeight =100
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =20655
+                    Top =140
+                    Width =1810
+                    Height =380
+                    ColumnWidth =1900
+                    ColumnOrder =4
+                    TabIndex =5
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    BorderColor =14475734
+                    ForeColor =4929318
+                    Name ="colDepartmentName"
+                    ControlSource ="DepartmentName"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    ConditionalFormat = Begin
+                        0x010000000e010000030000000100000000000000000000001b00000001ff0000 ,
+                        0x23486d00dfeaf90001000000000000001d0000003800000001ff000020574700 ,
+                        0xddf1ea0001000000000000003a0000005500000001ff000064491200f8edcf00 ,
+                        0x28005b004400650070006100720074006d0065006e007400490044005d002d00 ,
+                        0x3100290020004d006f006400200038003d00300000000000000028005b004400 ,
+                        0x650070006100720074006d0065006e007400490044005d002d00310029002000 ,
+                        0x4d006f006400200038003d00310000000000000028005b004400650070006100 ,
+                        0x720074006d0065006e007400490044005d002d003100290020004d006f006400 ,
+                        0x200038003d003200000000000000
+                    End
+                    GUID = Begin
+                        0x1172f3925ab5294f852d31bd4514ed52
+                    End
+
+                    LayoutCachedLeft =20655
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =22465
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ConditionalFormat14 = Begin
+                        0x010008000000010000000000000001ff000023486d00dfeaf9001a0000002800 ,
+                        0x5b004400650070006100720074006d0065006e007400490044005d002d003100 ,
+                        0x290020004d006f006400200038003d003000000000000000000000dfeaf90000 ,
+                        0x00000000000000010000000000000001ff000020574700ddf1ea001a00000028 ,
+                        0x005b004400650070006100720074006d0065006e007400490044005d002d0031 ,
+                        0x00290020004d006f006400200038003d003100000000000000000000ddf1ea00 ,
+                        0x0000000000000000010000000000000001ff000064491200f8edcf001a000000 ,
+                        0x28005b004400650070006100720074006d0065006e007400490044005d002d00 ,
+                        0x3100290020004d006f006400200038003d003200000000000000000000f8edcf ,
+                        0x000000000000000000010000000000000001ff000051377200ebe4f6001a0000 ,
+                        0x0028005b004400650070006100720074006d0065006e007400490044005d002d ,
+                        0x003100290020004d006f006400200038003d003300000000000000000000ebe4 ,
+                        0xf6000000000000000000010000000000000001ff0000722f4300f6e2e7001a00 ,
+                        0x000028005b004400650070006100720074006d0065006e007400490044005d00 ,
+                        0x2d003100290020004d006f006400200038003d003400000000000000000000f6 ,
+                        0xe2e7000000000000000000010000000000000001ff00001d535d00dceff1001a ,
+                        0x00000028005b004400650070006100720074006d0065006e007400490044005d ,
+                        0x002d003100290020004d006f006400200038003d003500000000000000000000 ,
+                        0xdceff1000000000000000000010000000000000001ff0000713d2400f8e6d900 ,
+                        0x1a00000028005b004400650070006100720074006d0065006e00740049004400 ,
+                        0x5d002d003100290020004d006f006400200038003d0036000000000000000000 ,
+                        0x00f8e6d9000000000000000000010000000000000001ff0000354b6000e6ebf1 ,
+                        0x001a00000028005b004400650070006100720074006d0065006e007400490044 ,
+                        0x005d002d003100290020004d006f006400200038003d00370000000000000000 ,
+                        0x0000e6ebf1000000000000000000
+                    End
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =223
+                            TextFontCharSet =0
+                            TextAlign =2
+                            TextFontFamily =18
+                            Left =1230
+                            Width =100
+                            Height =100
+                            Name ="Label11"
+                            Caption ="Department"
+                            FontName ="Times New Roman"
+                            GUID = Begin
+                                0x89ee9fcc79302c4aae33f3ede2460f33
+                            End
+                            LayoutCachedLeft =1230
+                            LayoutCachedWidth =1330
+                            LayoutCachedHeight =100
+                            ThemeFontIndex =-1
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =12955
+                    Top =140
+                    Width =1830
+                    Height =380
+                    ColumnWidth =2000
+                    ColumnOrder =6
+                    TabIndex =6
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    BorderColor =14475734
+                    ForeColor =4929318
+                    Name ="colProjectName"
+                    ControlSource ="ProjectName"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    GUID = Begin
+                        0x2629ccfcb007664fa040bd500d6b4a74
+                    End
+
+                    LayoutCachedLeft =12955
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =14785
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =223
+                            TextAlign =2
+                            Left =3630
+                            Width =100
+                            Height =100
+                            Name ="Label13"
+                            Caption ="Project"
+                            GUID = Begin
+                                0xddc496ea8bb54a4aad313aa83657c202
+                            End
+                            LayoutCachedLeft =3630
+                            LayoutCachedWidth =3730
+                            LayoutCachedHeight =100
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =10755
+                    Top =140
+                    Width =2130
+                    Height =380
+                    ColumnWidth =2200
+                    ColumnOrder =7
+                    TabIndex =7
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    BorderColor =14475734
+                    ForeColor =4929318
+                    Name ="colActualStart"
+                    ControlSource ="ActualStart"
+                    Format ="yyyy-mm-dd"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    GUID = Begin
+                        0x27afe974e12fa1469f6a5423167945d2
+                    End
+
+                    LayoutCachedLeft =10755
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =12885
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    GridlineThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =223
+                            TextAlign =2
+                            Left =3630
+                            Width =100
+                            Height =100
+                            Name ="Label15"
+                            Caption ="Actual start"
+                            GUID = Begin
+                                0x48d6499c1f3ca442857983f5234e80a9
+                            End
+                            LayoutCachedLeft =3630
+                            LayoutCachedWidth =3730
+                            LayoutCachedHeight =100
+                            BackThemeColorIndex =-1
+                            BorderThemeColorIndex =-1
+                            ForeThemeColorIndex =-1
+                            GridlineThemeColorIndex =-1
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    ScrollBars =2
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =3
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =14855
+                    Top =60
+                    Width =5730
+                    Height =640
+                    ColumnWidth =5595
+                    ColumnOrder =5
+                    TabIndex =8
+                    LeftMargin =50
+                    TopMargin =30
+                    RightMargin =50
+                    BottomMargin =30
+                    BackColor =15854566
+                    BorderColor =14475734
+                    ForeColor =4929318
+                    Name ="colDescription"
+                    ControlSource ="Description"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    ControlTipText ="Click to scroll through a long description. Double-click to open the report."
+                    GUID = Begin
+                        0x928967879f5f454793575a38d8d1937c
+                    End
+
+                    LayoutCachedLeft =14855
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =20585
+                    LayoutCachedHeight =700
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =223
+                            Left =1230
+                            Width =100
+                            Height =100
+                            Name ="Label17"
+                            Caption ="Description / شرح"
+                            GUID = Begin
+                                0x8c533fd7fd1f124e86f4e8d14847654a
+                            End
+                            LayoutCachedLeft =1230
+                            LayoutCachedWidth =1330
+                            LayoutCachedHeight =100
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    ColumnHidden = NotDefault
+                    OverlapFlags =223
+                    TextFontFamily =18
+                    IMESentenceMode =3
+                    Width =100
+                    Height =100
+                    ColumnWidth =0
+                    ColumnOrder =13
+                    FontSize =10
+                    TabIndex =9
+                    TopMargin =180
+                    BorderColor =14475734
+                    ForeColor =3158558
+                    Name ="colDepartmentID"
+                    ControlSource ="DepartmentID"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Times New Roman"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    GUID = Begin
+                        0x1555328dee655e4ab2d77b2f92f4716c
+                    End
+
+                    LayoutCachedWidth =100
+                    LayoutCachedHeight =100
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =93
+                            Width =100
+                            Height =100
+                            Name ="Label19"
+                            Caption ="Department ID"
+                            GUID = Begin
+                                0x1e14585442fc344bb59bcb1b0ae0348f
+                            End
+                            LayoutCachedWidth =100
+                            LayoutCachedHeight =100
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    ColumnHidden = NotDefault
+                    OverlapFlags =247
+                    TextFontFamily =18
+                    IMESentenceMode =3
+                    Width =100
+                    Height =100
+                    ColumnWidth =0
+                    ColumnOrder =14
+                    FontSize =10
+                    TabIndex =10
+                    TopMargin =180
+                    BorderColor =14475734
+                    ForeColor =3158558
+                    Name ="colDescriptionSort"
+                    ControlSource ="DescriptionSort"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Times New Roman"
+                    ControlTipText ="Double-click to edit this report / برای ویرایش دوبار کلیک کنید"
+                    GUID = Begin
+                        0x7b1f6ebc3deb824687fc72bf21be22f0
+                    End
+
+                    LayoutCachedWidth =100
+                    LayoutCachedHeight =100
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =255
+                            Width =100
+                            Height =100
+                            Name ="Label21"
+                            Caption ="Description sort"
+                            GUID = Begin
+                                0x2dad91399aee2045ba599d7b1f2b30b2
+                            End
+                            LayoutCachedWidth =100
+                            LayoutCachedHeight =100
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =24665
+                    Top =140
+                    Width =1490
+                    Height =380
+                    ColumnWidth =1695
+                    ColumnOrder =2
+                    TabIndex =11
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    ForeColor =4929318
+                    Name ="colJalaliDate"
+                    ControlSource ="JalaliDate"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x20c0484d4e599143866c2e367b1fa0e8
+                    End
+
+                    LayoutCachedLeft =24665
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =26155
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =215
+                            TextAlign =2
+                            Left =1230
+                            Width =100
+                            Height =100
+                            ForeColor =6299648
+                            Name ="Label23"
+                            Caption ="تاریخ"
+                            GUID = Begin
+                                0xd9d87a58116648458c6feda511f6874d
+                            End
+                            LayoutCachedLeft =1230
+                            LayoutCachedWidth =1330
+                            LayoutCachedHeight =100
+                            ForeThemeColorIndex =-1
+                            ForeTint =100.0
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =9355
+                    Top =140
+                    Width =1330
+                    Height =380
+                    ColumnWidth =1580
+                    ColumnOrder =8
+                    TabIndex =12
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    ForeColor =4929318
+                    Name ="colPriority"
+                    ControlSource ="PriorityName"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xabcf76f251cb7e478f2dfd47223628d5
+                    End
+
+                    LayoutCachedLeft =9355
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =10685
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =223
+                            TextFontCharSet =0
+                            Left =3630
+                            Width =100
+                            Height =100
+                            FontSize =10
+                            FontWeight =700
+                            Name ="lblcolPriority"
+                            Caption ="Priority"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x4db43cf61b206e428399be6fcb60271e
+                            End
+                            LayoutCachedLeft =3630
+                            LayoutCachedWidth =3730
+                            LayoutCachedHeight =100
+                            ThemeFontIndex =-1
+                        End
+                    End
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    DecimalPlaces =0
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =8035
+                    Top =140
+                    Width =1250
+                    Height =380
+                    ColumnWidth =1470
+                    ColumnOrder =9
+                    TabIndex =13
+                    LeftMargin =50
+                    TopMargin =55
+                    RightMargin =50
+                    BottomMargin =20
+                    BackColor =15854566
+                    ForeColor =4929318
+                    Name ="colProgress"
+                    ControlSource ="Progress"
+                    Format ="Percent"
+                    OnDblClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xd930357978a7b44a95e05229c42436c3
+                    End
+
+                    LayoutCachedLeft =8035
+                    LayoutCachedTop =140
+                    LayoutCachedWidth =9285
+                    LayoutCachedHeight =520
+                    BackThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =223
+                            TextFontCharSet =0
+                            Left =3630
+                            Width =100
+                            Height =100
+                            FontSize =10
+                            FontWeight =700
+                            Name ="lblcolProgress"
+                            Caption ="Progress %"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0xce6f99215f29b3439fd1a93bdf94447c
+                            End
+                            LayoutCachedLeft =3630
+                            LayoutCachedWidth =3730
+                            LayoutCachedHeight =100
+                            ThemeFontIndex =-1
+                        End
+                    End
+                End
+                Begin CheckBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    ReadingOrder =1
+                    Left =7208
+                    Top =240
+                    Width =235
+                    Height =300
+                    ColumnWidth =1550
+                    ColumnOrder =10
+                    TabIndex =14
+                    Name ="colActionList"
+                    ControlSource ="ActionList"
+                    OnDblClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x1a78cf52cf9fe44c849aee28dda409e4
+                    End
+
+                    LayoutCachedLeft =7208
+                    LayoutCachedTop =240
+                    LayoutCachedWidth =7443
+                    LayoutCachedHeight =540
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =215
+                            TextFontCharSet =0
+                            Left =3630
+                            Width =100
+                            Height =100
+                            FontSize =10
+                            FontWeight =700
+                            ForeColor =3158558
+                            Name ="lblcolActionList"
+                            Caption ="Action List"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x9f942156b11de644a3f259d195c39b47
+                            End
+                            LayoutCachedLeft =3630
+                            LayoutCachedWidth =3730
+                            LayoutCachedHeight =100
+                            ThemeFontIndex =-1
+                            ForeThemeColorIndex =-1
+                        End
+                    End
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+Private Sub EditCurrent()
+    On Error GoTo Failed
+    Dim copyValues As Variant
+    If IsNull(Me.colReportID) Then Exit Sub
+
+    DoCmd.OpenForm "Report Entry", , , , , acDialog, CStr(Me.colReportID)
+    ' The copy button hides the dialog so the caller can retrieve the draft.
+    If Not CurrentProject.AllForms("Report Entry").IsLoaded Then Exit Sub
+    copyValues = Forms("Report Entry").TakeCopyValues()
+    If IsEmpty(copyValues) Then Exit Sub
+
+    DoCmd.Close acForm, "Report Entry"
+    DoCmd.OpenForm "Report Entry", , , , , acWindowNormal, "NEW"
+    Forms("Report Entry").PrefillCopy copyValues
+    Exit Sub
+
+Failed:
+    Dim message As String
+    message = Err.Description
+    On Error Resume Next
+    If CurrentProject.AllForms("Report Entry").IsLoaded Then Forms("Report Entry").Visible = True
+    MsgBox "Could not open the report: " & message, vbExclamation, "Daily report"
+End Sub
+Private Sub colReportID_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colReportDate_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colWorkOrderNumber_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colPermitNumber_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colLocationTag_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colDepartmentName_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colProjectName_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colActualStart_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colDescription_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colDepartmentID_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+Private Sub colDescriptionSort_DblClick(Cancel As Integer)
+EditCurrent
+End Sub
+
+Private Sub colJalaliDate_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+
+Private Sub colPriority_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+
+Private Sub colProgress_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+
+Private Sub colActionList_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Public Sub cmdRowHeight_Click()
+    Dim rowHeight As Long
+    If Me.Section(acDetail).Height < 1500 Then
+        rowHeight = 2040
+        Me.cmdRowHeight.Caption = "Compact rows"
+    Else
+        rowHeight = 760
+        Me.cmdRowHeight.Caption = "Expand rows"
+    End If
+    If rowHeight > Me.Section(acDetail).Height Then Me.Section(acDetail).Height = rowHeight
+    Me.colDescription.Height = rowHeight - 120
+    Dim cell As control
+    For Each cell In Me.Section(acDetail).Controls
+        If cell.Visible And cell.Name <> "colDescription" Then
+            If cell.ControlType = acTextBox Or cell.ControlType = acCheckBox Then cell.top = (rowHeight - cell.Height) \ 2
+        End If
+    Next
+    Me.Section(acDetail).Height = rowHeight
+End Sub

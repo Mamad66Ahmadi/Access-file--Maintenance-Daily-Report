@@ -1,0 +1,4 @@
+Microsoft Access encountered an error while importing the object 'Report Grid Centered'.
+
+Error encountered at line 175.
+Expected: 'Begin'.  Found: Label.

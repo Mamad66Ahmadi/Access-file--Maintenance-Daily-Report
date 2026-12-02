@@ -1,0 +1,314 @@
+Option Compare Database
+Option Explicit
+
+' The centred report grid.
+'
+' Access repeats one Detail section for every record of a continuous form, so
+' a row cannot grow with its text.  The description is therefore laid out in
+' exactly two lines by DescriptionPreview(): text that does not fit is cut on
+' a word boundary and closes with an ellipsis, so it is obvious that more text
+' exists.  Double-clicking a row opens the full report.
+'
+' The columns are re-applied whenever the window changes size.  Columns keep
+' their natural width; the description absorbs the remaining space, so the
+' table fills wide screens and still fits a narrow window without a
+' horizontal scrollbar.
+
+Private Type ColumnSpec
+    DetailName As String
+    HeaderName As String
+    DesignWidth As Long
+    MinWidth As Long
+End Type
+
+Private columnSpecs(0 To 12) As ColumnSpec
+Private layoutBuilt As Boolean
+Private fitting As Boolean
+Private applying As Boolean
+Private lastAppliedWidth As Long
+Private pendingPreview As Boolean
+
+Private Const RowHeightTwips As Long = 760
+Private Const DescriptionIndex As Long = 7
+Private Const DescriptionCell As String = "colDescription"
+Private Const CheckBoxCell As String = "colActionList"
+Private Const CheckBoxSize As Long = 235
+Private Const DescriptionMargins As Long = 280
+Private Const MinTableWidth As Long = 4800
+Private Const MaxTableWidth As Long = 46000
+
+Private Sub Form_Load()
+    On Error Resume Next
+    FitColumns
+End Sub
+
+Private Sub Form_Resize()
+    FitColumns
+End Sub
+
+Private Sub Form_Timer()
+    On Error GoTo Finished
+    Me.TimerInterval = 0
+    If Not pendingPreview Then Exit Sub
+    pendingPreview = False
+    RefreshDescriptionPreview
+Finished:
+End Sub
+
+Private Sub Form_Unload(Cancel As Integer)
+    On Error Resume Next
+    Me.TimerInterval = 0
+End Sub
+
+' Re-runs the record source so the query computes the preview again with the
+' new description width.  The current record is kept selected.
+Public Sub RefreshDescriptionPreview()
+    Dim recordID As Long
+    Dim records As DAO.Recordset
+
+    On Error GoTo Failed
+    recordID = 0
+    If Not IsNull(Me.colReportID) Then recordID = CLng(Me.colReportID)
+    Me.Requery
+    If recordID > 0 Then
+        Set records = Me.RecordsetClone
+        records.FindFirst "[ReportID]=" & recordID
+        If Not records.NoMatch Then Me.Bookmark = records.Bookmark
+        records.Close
+    End If
+    Exit Sub
+Failed:
+    On Error Resume Next
+    If Not records Is Nothing Then records.Close
+End Sub
+
+Public Sub FitColumns()
+    Dim available As Long
+    Dim index As Long, width As Long, leftEdge As Long
+    Dim widths(0 To 12) As Double
+    Dim baseTotal As Double, total As Double, slack As Double, deficit As Double
+    Dim extra As Double, guard As Long
+
+    If fitting Then Exit Sub
+    fitting = True
+    On Error GoTo Finished
+    BuildLayout
+
+    available = CLng(Me.InsideWidth)
+    If available > MaxTableWidth Then available = MaxTableWidth
+    If available < MinTableWidth Then GoTo Finished
+    If available = lastAppliedWidth Then GoTo Finished
+    lastAppliedWidth = available
+
+    baseTotal = 0
+    For index = 0 To 12
+        widths(index) = columnSpecs(index).DesignWidth
+        baseTotal = baseTotal + widths(index)
+    Next index
+
+    If available >= baseTotal Then
+        ' everything keeps its natural width; the description takes the rest
+        widths(DescriptionIndex) = widths(DescriptionIndex) + (available - baseTotal)
+    Else
+        ' shrink towards the minimum widths, never past them
+        total = baseTotal
+        Do While total > available + 1
+            deficit = total - available
+            slack = 0
+            For index = 0 To 12
+                If widths(index) > columnSpecs(index).MinWidth Then
+                    slack = slack + (widths(index) - columnSpecs(index).MinWidth)
+                End If
+            Next index
+            If slack < 1 Then Exit Do
+            If deficit > slack Then deficit = slack
+            For index = 0 To 12
+                If widths(index) > columnSpecs(index).MinWidth Then
+                    widths(index) = widths(index) - deficit * (widths(index) - columnSpecs(index).MinWidth) / slack
+                End If
+            Next index
+            total = 0
+            For index = 0 To 12
+                total = total + widths(index)
+            Next index
+            guard = guard + 1
+            If guard > 12 Then Exit Do
+        Loop
+    End If
+
+    leftEdge = 0
+    For index = 0 To 12
+        width = CLng(widths(index))
+        If index = 12 Then width = available - leftEdge
+        If width < 60 Then width = 60
+        ApplyColumn index, leftEdge, width
+        leftEdge = leftEdge + width
+    Next index
+
+    ApplyChrome available
+    ApplyDescriptionScale
+Finished:
+    fitting = False
+End Sub
+
+Private Sub ApplyChrome(ByVal available As Long)
+    Dim strip As control
+
+    On Error Resume Next
+    Set strip = Nothing
+    Set strip = Me.Controls("lnRowDivider")
+    If Not strip Is Nothing Then
+        strip.left = 0
+        strip.Width = available
+    End If
+    Set strip = Nothing
+    Set strip = Me.Controls("lnHeaderAccent")
+    If Not strip Is Nothing Then
+        strip.left = 0
+        strip.Width = available
+    End If
+    Set strip = Nothing
+End Sub
+
+Private Sub ApplyDescriptionScale()
+    Dim pixels As Long
+
+    If applying Then Exit Sub
+    applying = True
+    On Error GoTo Finished
+    pixels = CLng((Me.colDescription.Width - DescriptionMargins) / Screen.TwipsPerPixelX)
+    If pixels < 60 Then pixels = 60
+    If pixels > 4000 Then pixels = 4000
+    If Abs(pixels - GridDescriptionPixels) > 6 Then
+        GridDescriptionPixels = pixels
+        pendingPreview = True
+        Me.TimerInterval = 0
+        Me.TimerInterval = 150
+    End If
+Finished:
+    applying = False
+End Sub
+
+Private Sub ApplyColumn(ByVal index As Long, ByVal leftEdge As Long, ByVal width As Long)
+    Dim cell As control, header As control
+
+    On Error Resume Next
+    Set header = Me.Controls(columnSpecs(index).HeaderName)
+    If Not header Is Nothing Then
+        header.left = leftEdge
+        header.Width = width
+    End If
+
+    Set cell = Me.Controls(columnSpecs(index).DetailName)
+    If Not cell Is Nothing Then
+        If columnSpecs(index).DetailName = CheckBoxCell Then
+            cell.Width = CheckBoxSize
+            cell.Height = CheckBoxSize
+            cell.left = leftEdge + (width - CheckBoxSize) \ 2
+            cell.top = (RowHeightTwips - CheckBoxSize) \ 2
+        Else
+            cell.left = leftEdge
+            cell.Width = width
+        End If
+    End If
+End Sub
+
+Private Sub BuildLayout()
+    If layoutBuilt Then Exit Sub
+    layoutBuilt = True
+    AddSpec 0, "colPermitNumber", "Label42", 1400, 900
+    AddSpec 1, "colWorkOrderNumber", "Label41", 1450, 900
+    AddSpec 2, "colActionList", "Label40", 700, 520
+    AddSpec 3, "colProgress", "Label39", 900, 620
+    AddSpec 4, "colPriority", "Label38", 1200, 800
+    AddSpec 5, "colActualStart", "Label37", 1500, 900
+    AddSpec 6, "colProjectName", "Label36", 1800, 1000
+    AddSpec 7, "colDescription", "Label35", 6000, 1800
+    AddSpec 8, "colDepartmentName", "Label34", 1800, 1000
+    AddSpec 9, "colLocationTag", "Label33", 1900, 1000
+    AddSpec 10, "colJalaliDate", "Label32", 1300, 900
+    AddSpec 11, "colReportDate", "Label31", 1300, 900
+    AddSpec 12, "colReportID", "Label30", 600, 420
+End Sub
+
+Private Sub AddSpec(ByVal index As Long, ByVal detailName As String, ByVal headerName As String, ByVal designWidth As Long, ByVal minWidth As Long)
+    columnSpecs(index).DetailName = detailName
+    columnSpecs(index).HeaderName = headerName
+    columnSpecs(index).DesignWidth = designWidth
+    columnSpecs(index).MinWidth = minWidth
+End Sub
+
+Private Sub EditCurrent()
+    Dim copyValues As Variant
+    Dim message As String
+
+    On Error GoTo Failed
+    If IsNull(Me.colReportID) Then Exit Sub
+
+    DoCmd.OpenForm "Report Entry", , , , , acDialog, CStr(Me.colReportID)
+    ' The copy button hides the dialog so the caller can retrieve the draft.
+    If Not CurrentProject.AllForms("Report Entry").IsLoaded Then Exit Sub
+    copyValues = Forms("Report Entry").TakeCopyValues()
+    If IsEmpty(copyValues) Then Exit Sub
+
+    DoCmd.Close acForm, "Report Entry"
+    DoCmd.OpenForm "Report Entry", , , , , acWindowNormal, "NEW"
+    Forms("Report Entry").PrefillCopy copyValues
+    Exit Sub
+
+Failed:
+    message = Err.Description
+    On Error Resume Next
+    If CurrentProject.AllForms("Report Entry").IsLoaded Then Forms("Report Entry").Visible = True
+    MsgBox "Could not open the report: " & message, vbExclamation, "Daily report"
+End Sub
+
+Private Sub colReportID_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colReportDate_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colWorkOrderNumber_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colPermitNumber_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colLocationTag_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colDepartmentName_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colProjectName_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colActualStart_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colDescription_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colDepartmentID_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+Private Sub colDescriptionSort_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+
+Private Sub colJalaliDate_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+
+Private Sub colPriority_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+
+Private Sub colProgress_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub
+
+Private Sub colActionList_DblClick(Cancel As Integer)
+    EditCurrent
+End Sub

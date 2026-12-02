@@ -1,0 +1,29 @@
+=== qryDailyReportGrid
+SELECT R.ReportID, R.ReportDate, JalaliDate(R.ReportDate) AS JalaliDate, R.LocationTag, R.DepartmentID, D.DepartmentName, R.Description, Left(Nz(R.Description,''),255) AS DescriptionSort, P.ProjectName, R.ActualStart, R.PriorityID, T.PriorityName, R.Progress, R.ActionList, R.WorkOrderNumber, R.PermitNumber
+FROM ((DailyReports AS R INNER JOIN Departments AS D ON R.DepartmentID = D.DepartmentID) LEFT JOIN Projects AS P ON R.ProjectID = P.ProjectID) LEFT JOIN Priority AS T ON R.PriorityID = T.PriorityID;
+
+
+=== qryDailyReportPage
+SELECT TOP 50 *
+FROM qryDailyReportGrid
+WHERE [ReportDate]>=#11/02/2026# AND [ReportDate]<#12/02/2026#
+ORDER BY [ReportDate] DESC , [ReportID] DESC;
+
+
+rows=53
+maxlen=271
+minlen=
+id=54 len=271 :: کمپرسور مشکلات زیادی داشت که تحت بررسی قرار گرفت هنوز مشخص نیست تکلیف چیست
+در همین راستا دیروز پتروشیمی کاویان شفت را بالانس کرد
+فردا قرار است توسط مهندس نوروزی چک و بررسی شود.
+اگر مشکلات زیاد بود باید برید زده شود
+با توجه به مشکلات مطرح شده هنوز کاری انجام نشده است.
+id=55 len=271 :: کمپرسور مشکلات زیادی داشت که تحت بررسی قرار گرفت هنوز مشخص نیست تکلیف چیست
+در همین راستا دیروز پتروشیمی کاویان شفت را بالانس کرد
+فردا قرار است توسط مهندس نوروزی چک و بررسی شود.
+اگر مشکلات زیاد بود باید برید زده شود
+با توجه به مشکلات مطرح شده هنوز کاری انجام نشده است.
+id=7 len=53 :: استارت دوباره کمپرسور و دیتاگیری دوباره در سیستم پیمز
+id=53 len=52 :: تاریخ و ساعت طبق چیزی که گفته شده بود bayad وارد شود
+id=16 len=42 :: این یکی mored باید با دقت بیشتری بررسی شود
+id=1 len=41 :: تعمیر پمپ بوتان همچنان در مراحل اولیه است

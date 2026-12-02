@@ -1,0 +1,56 @@
+Detail H=760 Back=16777215 Alt=16446961
+Header H=440
+Form W=28500 InsideW=16155
+CTL Label30 type=100 sec=1 L=27690 T=80 W=750 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label31 type=100 sec=1 L=26190 T=80 W=1500 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label32 type=100 sec=1 L=24630 T=80 W=1560 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label33 type=100 sec=1 L=22500 T=80 W=2130 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label34 type=100 sec=1 L=20620 T=80 W=1880 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label35 type=100 sec=1 L=14820 T=80 W=3750 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label36 type=100 sec=1 L=12920 T=80 W=1900 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label37 type=100 sec=1 L=10720 T=80 W=2200 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label38 type=100 sec=1 L=9320 T=80 W=1400 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label39 type=100 sec=1 L=8000 T=80 W=1320 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label40 type=100 sec=1 L=6650 T=80 W=1350 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label41 type=100 sec=1 L=5130 T=80 W=1520 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL Label42 type=100 sec=1 L=3630 T=80 W=1500 H=300 Font=Tahoma/10 Align=2 Back=16777215 CS= SB= CF=0
+CTL cmdRowHeight type=104 sec=1 L=18600 T=45 W=1960 H=350 Font=Tahoma/9 Align= Back=14461583 CS= SB= CF=0
+CTL colReportID type=109 sec=0 L=27725 T=140 W=680 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=ReportID SB=0 CF=0
+CTL Label1 type=100 sec=0 L=1230 T=0 W=100 H=100 Font=Calibri/11 Align=2 Back=16777215 CS= SB= CF=0
+CTL colReportDate type=109 sec=0 L=26225 T=140 W=1430 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=ReportDate SB=0 CF=0
+CTL Label3 type=100 sec=0 L=1230 T=0 W=100 H=100 Font=Calibri/11 Align=2 Back=16777215 CS= SB= CF=0
+CTL colWorkOrderNumber type=109 sec=0 L=5165 T=140 W=1450 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=WorkOrderNumber SB=0 CF=0
+CTL Label5 type=100 sec=0 L=3630 T=0 W=100 H=100 Font=Times New Roman/11 Align=2 Back=16777215 CS= SB= CF=0
+CTL colPermitNumber type=109 sec=0 L=3665 T=140 W=1430 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=PermitNumber SB=0 CF=0
+CTL Label7 type=100 sec=0 L=3630 T=0 W=100 H=100 Font=Times New Roman/11 Align=2 Back=16777215 CS= SB= CF=0
+CTL colLocationTag type=109 sec=0 L=22535 T=140 W=2060 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=LocationTag SB=0 CF=0
+CTL Label9 type=100 sec=0 L=1230 T=0 W=100 H=100 Font=Calibri/11 Align=2 Back=16777215 CS= SB= CF=0
+CTL colDepartmentName type=109 sec=0 L=20655 T=140 W=1810 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=DepartmentName SB=0 CF=8
+CTL Label11 type=100 sec=0 L=1230 T=0 W=100 H=100 Font=Times New Roman/11 Align=2 Back=16777215 CS= SB= CF=0
+CTL colProjectName type=109 sec=0 L=12955 T=140 W=1830 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=ProjectName SB=0 CF=0
+CTL Label13 type=100 sec=0 L=3630 T=0 W=100 H=100 Font=Calibri/11 Align=2 Back=16777215 CS= SB= CF=0
+CTL colActualStart type=109 sec=0 L=10755 T=140 W=2130 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=ActualStart SB=0 CF=0
+CTL Label15 type=100 sec=0 L=3630 T=0 W=100 H=100 Font=Calibri/11 Align=2 Back=16777215 CS= SB= CF=0
+CTL colDescription type=109 sec=0 L=14855 T=60 W=5730 H=640 Font=Tahoma/11 Align=3 Back=15854566 CS=Description SB=2 CF=0
+CTL Label17 type=100 sec=0 L=1230 T=0 W=100 H=100 Font=Calibri/11 Align=0 Back=16777215 CS= SB= CF=0
+CTL colDepartmentID type=109 sec=0 L=0 T=0 W=100 H=100 Font=Times New Roman/10 Align=0 Back=16777215 CS=DepartmentID SB=0 CF=0
+CTL Label19 type=100 sec=0 L=0 T=0 W=100 H=100 Font=Calibri/11 Align=0 Back=16777215 CS= SB= CF=0
+CTL colDescriptionSort type=109 sec=0 L=0 T=0 W=100 H=100 Font=Times New Roman/10 Align=0 Back=16777215 CS=DescriptionSort SB=0 CF=0
+CTL Label21 type=100 sec=0 L=0 T=0 W=100 H=100 Font=Calibri/11 Align=0 Back=16777215 CS= SB= CF=0
+CTL colJalaliDate type=109 sec=0 L=24665 T=140 W=1490 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=JalaliDate SB=0 CF=0
+CTL Label23 type=100 sec=0 L=1230 T=0 W=100 H=100 Font=Calibri/11 Align=2 Back=16777215 CS= SB= CF=0
+CTL colPriority type=109 sec=0 L=9355 T=140 W=1330 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=PriorityName SB=0 CF=0
+CTL lblcolPriority type=100 sec=0 L=3630 T=0 W=100 H=100 Font=Tahoma/10 Align=0 Back=16777215 CS= SB= CF=0
+CTL colProgress type=109 sec=0 L=8035 T=140 W=1250 H=380 Font=Tahoma/11 Align=2 Back=15854566 CS=Progress SB=0 CF=0
+CTL lblcolProgress type=100 sec=0 L=3630 T=0 W=100 H=100 Font=Tahoma/10 Align=0 Back=16777215 CS= SB= CF=0
+CTL colActionList type=106 sec=0 L=7208 T=240 W=235 H=300 Font=/ Align= Back= CS=ActionList SB= CF=0
+CTL lblcolActionList type=100 sec=0 L=3630 T=0 W=100 H=100 Font=Tahoma/10 Align=0 Back=16777215 CS= SB= CF=0
+Caption=Daily report rows
+=== qryDailyReportGrid
+SELECT R.ReportID, R.ReportDate, JalaliDate(R.ReportDate) AS JalaliDate, R.LocationTag, R.DepartmentID, D.DepartmentName, R.Description, Left(Nz(R.Description,''),255) AS DescriptionSort, P.ProjectName, R.ActualStart, R.PriorityID, T.PriorityName, R.Progress, R.ActionList, R.WorkOrderNumber, R.PermitNumber
+FROM ((DailyReports AS R INNER JOIN Departments AS D ON R.DepartmentID = D.DepartmentID) LEFT JOIN Projects AS P ON R.ProjectID = P.ProjectID) LEFT JOIN Priority AS T ON R.PriorityID = T.PriorityID;
+
+COMPONENTS: Form_Departments, Form_Projects, Form_Home, MaintenanceServices, Form_Report Grid, Report_Daily Reports Print, Form_Report Grid Centered, Form_Report Entry, Form_Reports
+grid module lines=93
+MaintenanceServices lines=88 hasGridPixels=False
+Reports lines=642 hasFitGridColumns=False
