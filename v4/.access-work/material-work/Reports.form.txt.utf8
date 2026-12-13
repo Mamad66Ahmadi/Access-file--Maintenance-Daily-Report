@@ -1,0 +1,2263 @@
+﻿Version =21
+VersionRequired =20
+PublishOption =1
+Checksum =569678480
+Begin Form
+    RecordSelectors = NotDefault
+    AutoCenter = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    TabularCharSet =178
+    Orientation =1
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridX =24
+    GridY =24
+    Width =28560
+    DatasheetFontHeight =11
+    ItemSuffix =61
+    Right =15480
+    Bottom =7635
+    TimerInterval =500
+    DatasheetGridlinesColor =15132391
+    RecSrcDt = Begin
+        0x51d52b6f17a1e640
+    End
+    GUID = Begin
+        0xbf0cd3d0f6177943bce176d3bdb7ea36
+    End
+    Caption ="Maintenance Daily Reports"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x000000000000000000000000000000005897af7f90000000e14d000000000000 ,
+        0x010403069c008803033f0000010001009a0b3408640001000f00580202000100 ,
+        0x5802030001004134002b1682f77f0000a02b1682f77f0000e14d000000000000 ,
+        0xe14d000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x220010016c031c003bd76afa0000000000000000000000000000000000000000 ,
+        0x0000000000000000080000000000000000000000070000000000020000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000010010000534d544a ,
+        0x00000000100000017b00630063006300360062003500390032002d0036006500 ,
+        0x630037002d0034003000350035002d0039003100340030002d00390039003400 ,
+        0x3700340061006600350035003500640033007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c004f7269656e ,
+        0x746174696f6e00504f525452414954005265736f6c7574696f6e004f7074696f ,
+        0x6e3100506170657253697a65004c4554544552004475706c6578004e4f4e4500 ,
+        0x494856537461706c696e67004f666600436f6c6f724d6f646500436f6c6f7200 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000001c0000005634444d01000000000000000000000000000000 ,
+        0x00000000
+    End
+    PrtDevNames = Begin
+        0x0800220032000100000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000041445f506f727400000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000
+    End
+    OnTimer ="[Event Procedure]"
+    OnResize ="[Event Procedure]"
+    OnLoad ="[Event Procedure]"
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000050014bd9240200002c8fcfdef87f0000 ,
+        0x00004bd924020000020000000000000050397bee240200004000000000000000 ,
+        0x01040306dc008803033f0000010001009a0b3408640001000f00580202000100 ,
+        0x5802030001004100340000000000000050a4af7f900000000b03100000000000 ,
+        0x00000000000000004900000000000000ca347bee240200000200000000000000 ,
+        0xc0347bee24020000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x220010016c031c003bd76afa0000000000000000000000000000000000000000 ,
+        0x0000000000000000080000000000000000000000070000000000020000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000010010000534d544a ,
+        0x00000000100000017b00630063006300360062003500390032002d0036006500 ,
+        0x630037002d0034003000350035002d0039003100340030002d00390039003400 ,
+        0x3700340061006600350035003500640033007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c004f7269656e ,
+        0x746174696f6e00504f525452414954005265736f6c7574696f6e004f7074696f ,
+        0x6e3100506170657253697a65004c4554544552004475706c6578004e4f4e4500 ,
+        0x494856537461706c696e67004f666600436f6c6f724d6f646500436f6c6f7200 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000001c0000005634444d01000000000000000000000000000000 ,
+        0x00000000
+    End
+    PrtDevNamesW = Begin
+        0x04001e002e000100000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000041004400 ,
+        0x5f0050006f007200740000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =178
+            FontSize =11
+            BorderColor =8355711
+            ForeColor =6710886
+            FontName ="Calibri"
+            GridlineColor =10921638
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =60.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            BorderColor =10921638
+            GridlineColor =10921638
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Line
+            BorderLineStyle =0
+            GridlineColor =10921638
+            BorderThemeColorIndex =0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            TextFontCharSet =178
+            FontSize =11
+            FontWeight =400
+            ForeColor =4210752
+            FontName ="Calibri"
+            GridlineColor =10921638
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackColor =14461583
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderColor =14461583
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverColor =15189940
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedColor =9917743
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeColor =4210752
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeColor =4210752
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            TextFontCharSet =178
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            BorderColor =10921638
+            ForeColor =4210752
+            FontName ="Calibri"
+            AsianLineBreak =1
+            GridlineColor =10921638
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin ComboBox
+            AddColon = NotDefault
+            TextFontCharSet =178
+            BorderLineStyle =0
+            LabelX =-1800
+            FontSize =11
+            BorderColor =10921638
+            ForeColor =3484194
+            FontName ="Calibri"
+            GridlineColor =10921638
+            AllowValueListEdits =1
+            InheritValueList =1
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ForeThemeColorIndex =2
+            ForeShade =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Subform
+            BorderLineStyle =0
+            BorderColor =10921638
+            GridlineColor =10921638
+            BorderThemeColorIndex =1
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            BorderShade =65.0
+            ShowPageHeaderAndPageFooter =1
+        End
+        Begin FormHeader
+            Height =4020
+            BackColor =16119795
+            Name ="ReportHeader"
+            Begin
+                Begin Rectangle
+                    Visible = NotDefault
+                    BackStyle =1
+                    OldBorderStyle =0
+                    OverlapFlags =93
+                    Width =60
+                    Height =60
+                    Name ="filtersPanel"
+                    GUID = Begin
+                        0x6c246cdb2a2c94449cbbd30e8ff25d00
+                    End
+                    LayoutCachedWidth =60
+                    LayoutCachedHeight =60
+                    BackThemeColorIndex =-1
+                End
+                Begin Rectangle
+                    BackStyle =1
+                    OldBorderStyle =0
+                    OverlapFlags =93
+                    Left =2220
+                    Width =19860
+                    Height =1250
+                    BackColor =5772050
+                    Name ="banner"
+                    GUID = Begin
+                        0x2f1e830e57375546af29f68a1fd24be5
+                    End
+                    LayoutCachedLeft =2220
+                    LayoutCachedWidth =22080
+                    LayoutCachedHeight =1250
+                    BackThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =223
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    Left =11040
+                    Top =240
+                    Width =10435
+                    Height =460
+                    FontSize =22
+                    ForeColor =16777215
+                    Name ="lblTitle"
+                    Caption ="Maintenance Daily Reports"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x857318a5d7bce84ca7ccb91d5d59bbd2
+                    End
+                    LayoutCachedLeft =11040
+                    LayoutCachedTop =240
+                    LayoutCachedWidth =21475
+                    LayoutCachedHeight =700
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    Left =15295
+                    Top =830
+                    Width =6180
+                    Height =300
+                    ForeColor =13490874
+                    Name ="lblSubtitle"
+                    Caption ="گزارش روزانه تعمیرات  |  جست‌وجو، مرتب‌سازی و ثبت گزارش"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x58dabac2ddb5734c974b5b0e2a2efaba
+                    End
+                    LayoutCachedLeft =15295
+                    LayoutCachedTop =830
+                    LayoutCachedWidth =21475
+                    LayoutCachedHeight =1130
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =3360
+                    Top =420
+                    Width =3300
+                    Height =460
+                    FontSize =10
+                    FontWeight =700
+                    TabIndex =2
+                    ForeColor =16777215
+                    Name ="cmdAdd"
+                    Caption ="+  Add new report"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xa27acc64e013f34196a394a673c22eef
+                    End
+
+                    LayoutCachedLeft =3360
+                    LayoutCachedTop =420
+                    LayoutCachedWidth =6660
+                    LayoutCachedHeight =880
+                    ForeThemeColorIndex =-1
+                    Gradient =0
+                    BackColor =10726710
+                    BackThemeColorIndex =-1
+                    BackTint =100.0
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    HoverColor =10726710
+                    HoverThemeColorIndex =-1
+                    HoverTint =100.0
+                    PressedColor =10726710
+                    PressedThemeColorIndex =-1
+                    PressedShade =100.0
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin Label
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    Left =17355
+                    Top =1620
+                    Width =3890
+                    Height =300
+                    FontSize =10
+                    ForeColor =3158558
+                    Name ="lblSearch"
+                    Caption ="Search text / number"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x90b1c613a52ed4479923665955005073
+                    End
+                    LayoutCachedLeft =17355
+                    LayoutCachedTop =1620
+                    LayoutCachedWidth =21245
+                    LayoutCachedHeight =1920
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin TextBox
+                    OverlapFlags =87
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    IMESentenceMode =3
+                    Left =17355
+                    Top =1920
+                    Width =3890
+                    Height =420
+                    FontSize =10
+                    TabIndex =5
+                    BorderColor =14475734
+                    ForeColor =3158558
+                    Name ="txtSearch"
+                    FontName ="Tahoma"
+                    ControlTipText ="Search description, work order, permit, location, department or project"
+                    GUID = Begin
+                        0xc54e8fd243ab0a4d87400a6424a82360
+                    End
+
+                    LayoutCachedLeft =17355
+                    LayoutCachedTop =1920
+                    LayoutCachedWidth =21245
+                    LayoutCachedHeight =2340
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    Left =7515
+                    Top =1620
+                    Width =1500
+                    Height =300
+                    FontSize =10
+                    ForeColor =3158558
+                    Name ="lblFrom"
+                    Caption ="From date"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x200d71afba58684b8e5f12b91fcdde13
+                    End
+                    LayoutCachedLeft =7515
+                    LayoutCachedTop =1620
+                    LayoutCachedWidth =9015
+                    LayoutCachedHeight =1920
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin TextBox
+                    OverlapFlags =87
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    IMESentenceMode =3
+                    Left =7515
+                    Top =1920
+                    Width =1550
+                    Height =420
+                    FontSize =10
+                    TabIndex =6
+                    BorderColor =14475734
+                    ForeColor =3158558
+                    Name ="txtFrom"
+                    Format ="Short Date"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x2dd8d90a06b9c542abc450163451c604
+                    End
+
+                    LayoutCachedLeft =7515
+                    LayoutCachedTop =1920
+                    LayoutCachedWidth =9065
+                    LayoutCachedHeight =2340
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    Left =9230
+                    Top =1620
+                    Width =1450
+                    Height =300
+                    FontSize =10
+                    ForeColor =3158558
+                    Name ="lblTo"
+                    Caption ="To date"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xc48319c6b2a7b74a9ed796a1515c830b
+                    End
+                    LayoutCachedLeft =9230
+                    LayoutCachedTop =1620
+                    LayoutCachedWidth =10680
+                    LayoutCachedHeight =1920
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin TextBox
+                    OverlapFlags =87
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    IMESentenceMode =3
+                    Left =9230
+                    Top =1920
+                    Width =1550
+                    Height =420
+                    FontSize =10
+                    TabIndex =7
+                    BorderColor =14475734
+                    ForeColor =3158558
+                    Name ="txtTo"
+                    Format ="Short Date"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x4986e01da646d14585c47cd0dd9b2eba
+                    End
+
+                    LayoutCachedLeft =9230
+                    LayoutCachedTop =1920
+                    LayoutCachedWidth =10780
+                    LayoutCachedHeight =2340
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    Left =10956
+                    Top =1620
+                    Width =1945
+                    Height =300
+                    FontSize =10
+                    ForeColor =3158558
+                    Name ="lblDepartment"
+                    Caption ="Department"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xe86f4e1e6dd61c4183f3dc7cf4dcaf21
+                    End
+                    LayoutCachedLeft =10956
+                    LayoutCachedTop =1620
+                    LayoutCachedWidth =12901
+                    LayoutCachedHeight =1920
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    OverlapFlags =87
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    IMESentenceMode =3
+                    ColumnCount =2
+                    ListWidth =2850
+                    Left =10958
+                    Top =1920
+                    Width =1940
+                    Height =420
+                    FontSize =10
+                    TabIndex =8
+                    BorderColor =14475734
+                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"300\""
+                    GUID = Begin
+                        0x2056fcc6b20c7e4a93b6214c56b532df
+                    End
+                    Name ="cboDepartment"
+                    RowSourceType ="Table/Query"
+                    RowSource ="SELECT DepartmentID, DepartmentName FROM Departments ORDER BY DepartmentName; "
+                    ColumnWidths ="0;2610"
+                    FontName ="Tahoma"
+                    BaseInfo ="\"SELECT DepartmentID, DepartmentName FROM Departments ORDER BY DepartmentName; "
+                        "\";\"Departments\";\"\";\"DepartmentID\";\"DepartmentName\";\"PK_Departments\""
+
+                    LayoutCachedLeft =10958
+                    LayoutCachedTop =1920
+                    LayoutCachedWidth =12898
+                    LayoutCachedHeight =2340
+                    ThemeFontIndex =-1
+                    BorderThemeColorIndex =-1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =17385
+                    Top =2520
+                    Width =1700
+                    Height =460
+                    FontSize =10
+                    FontWeight =700
+                    TabIndex =4
+                    ForeColor =128
+                    Name ="cmdFilter"
+                    Caption ="Apply filters"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x4169b4669292ed43978c011c8071f784
+                    End
+
+                    LayoutCachedLeft =17385
+                    LayoutCachedTop =2520
+                    LayoutCachedWidth =19085
+                    LayoutCachedHeight =2980
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =4943891
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    HoverForeColor =128
+                    HoverForeThemeColorIndex =-1
+                    HoverForeTint =100.0
+                    PressedForeColor =128
+                    PressedForeThemeColorIndex =-1
+                    PressedForeTint =100.0
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =19275
+                    Top =2520
+                    Width =1900
+                    Height =460
+                    FontSize =10
+                    TabIndex =3
+                    ForeColor =4943891
+                    Name ="cmdClear"
+                    Caption ="Clear filters"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x4bb84e4ad595a241916339fadb117e41
+                    End
+
+                    LayoutCachedLeft =19275
+                    LayoutCachedTop =2520
+                    LayoutCachedWidth =21175
+                    LayoutCachedHeight =2980
+                    ForeThemeColorIndex =-1
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =7515
+                    Top =2520
+                    Width =1656
+                    Height =460
+                    FontSize =10
+                    TabIndex =14
+                    ForeColor =4943891
+                    Name ="cmdToday"
+                    Caption ="Today"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x268fb2587a925f4581c353cf6bb40f26
+                    End
+
+                    LayoutCachedLeft =7515
+                    LayoutCachedTop =2520
+                    LayoutCachedWidth =9171
+                    LayoutCachedHeight =2980
+                    ForeThemeColorIndex =-1
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =4065
+                    Top =3360
+                    Width =1690
+                    Height =460
+                    FontSize =10
+                    FontWeight =700
+                    TabIndex =11
+                    ForeColor =6567968
+                    Name ="cmdRefresh"
+                    Caption ="Refresh"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x2aa42e498683a54d8a81e9e285e1bd63
+                    End
+
+                    LayoutCachedLeft =4065
+                    LayoutCachedTop =3360
+                    LayoutCachedWidth =5755
+                    LayoutCachedHeight =3820
+                    ForeThemeColorIndex =4
+                    ForeTint =100.0
+                    ForeShade =50.0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14408667
+                    BorderThemeColorIndex =6
+                    BorderTint =40.0
+                    ThemeFontIndex =-1
+                    HoverForeColor =6567968
+                    HoverForeThemeColorIndex =4
+                    HoverForeTint =100.0
+                    HoverForeShade =50.0
+                    PressedForeColor =6567968
+                    PressedForeThemeColorIndex =4
+                    PressedForeTint =100.0
+                    PressedForeShade =50.0
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    Left =16410
+                    Top =3480
+                    Width =1770
+                    Height =320
+                    FontSize =10
+                    ForeColor =6975579
+                    Name ="lblCount"
+                    Caption ="1 - 20 / 20 reports"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x3f0b1124561138469799458b3971cb50
+                    End
+                    LayoutCachedLeft =14730
+                    LayoutCachedTop =3480
+                    LayoutCachedWidth =18180
+                    LayoutCachedHeight =3800
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =535
+                    Top =3360
+                    Width =1690
+                    Height =460
+                    FontSize =9
+                    TabIndex =1
+                    Name ="cmdExportExcel"
+                    Caption ="Export Excel"
+                    OnClick ="[Event Procedure]"
+                    ControlTipText ="Export all filtered results to an Excel workbook"
+                    GUID = Begin
+                        0xd3671923c753174e810593898d678a63
+                    End
+
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =2355
+                    Top =3360
+                    Width =1540
+                    Height =460
+                    FontSize =9
+                    Name ="cmdPrintReports"
+                    Caption ="⎙  Print reports"
+                    OnClick ="[Event Procedure]"
+                    ControlTipText ="Print all filtered results"
+                    GUID = Begin
+                        0x5e06a6364b04b34fa85684859f8629e6
+                    End
+
+                    LayoutCachedLeft =2355
+                    LayoutCachedTop =3360
+                    LayoutCachedWidth =3895
+                    LayoutCachedHeight =3820
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =9360
+                    Top =2520
+                    Width =1656
+                    Height =460
+                    FontSize =10
+                    TabIndex =13
+                    ForeColor =4943891
+                    Name ="cmdLastTwo"
+                    Caption ="Last two days"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xf987fac7e707174fa757e5cbe8e9d298
+                    End
+
+                    LayoutCachedLeft =9360
+                    LayoutCachedTop =2520
+                    LayoutCachedWidth =11016
+                    LayoutCachedHeight =2980
+                    ForeThemeColorIndex =-1
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =11190
+                    Top =2520
+                    Width =1656
+                    Height =460
+                    FontSize =10
+                    TabIndex =12
+                    ForeColor =4943891
+                    Name ="cmdLastSeven"
+                    Caption ="Last seven days"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xe10502698dcfbb48844deafa650fdfda
+                    End
+
+                    LayoutCachedLeft =11190
+                    LayoutCachedTop =2520
+                    LayoutCachedWidth =12846
+                    LayoutCachedHeight =2980
+                    ForeThemeColorIndex =-1
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    Left =19895
+                    Top =3460
+                    Width =1700
+                    Height =320
+                    FontSize =10
+                    Name ="lblRows"
+                    Caption ="Rows / تعداد ردیف"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xe8e48111199c0b42af00b6355c39ae12
+                    End
+                    LayoutCachedLeft =19895
+                    LayoutCachedTop =3460
+                    LayoutCachedWidth =21595
+                    LayoutCachedHeight =3780
+                    ThemeFontIndex =-1
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    RowSourceTypeInt =1
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    IMESentenceMode =3
+                    Left =18595
+                    Top =3380
+                    Width =1200
+                    Height =420
+                    FontSize =10
+                    TabIndex =16
+                    GUID = Begin
+                        0x6f8af2963527564ab9c7684c40e52c6f
+                    End
+                    Name ="cboPageSize"
+                    RowSourceType ="Value List"
+                    RowSource ="50;100;200"
+                    AfterUpdate ="[Event Procedure]"
+                    FontName ="Tahoma"
+
+                    LayoutCachedLeft =18595
+                    LayoutCachedTop =3380
+                    LayoutCachedWidth =19795
+                    LayoutCachedHeight =3800
+                    ThemeFontIndex =-1
+                End
+                Begin CommandButton
+                    Enabled = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =12685
+                    Top =3360
+                    Width =1600
+                    Height =460
+                    FontSize =10
+                    TabIndex =17
+                    ForeColor =0
+                    Name ="cmdFirst"
+                    Caption ="First | ابتدا"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x6160b398b7d1184f8f2af5171255e26c
+                    End
+
+                    LayoutCachedLeft =12685
+                    LayoutCachedTop =3360
+                    LayoutCachedWidth =14285
+                    LayoutCachedHeight =3820
+                    ForeTint =100.0
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    Enabled = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =10685
+                    Top =3360
+                    Width =1800
+                    Height =460
+                    FontSize =10
+                    TabIndex =18
+                    ForeColor =0
+                    Name ="cmdPrevious"
+                    Caption ="Previous | قبلی"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x3147035a075240479dbefcb3959b4a09
+                    End
+
+                    LayoutCachedLeft =10685
+                    LayoutCachedTop =3360
+                    LayoutCachedWidth =12485
+                    LayoutCachedHeight =3820
+                    ForeTint =100.0
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    Left =9420
+                    Top =3460
+                    Width =1065
+                    Height =320
+                    FontSize =10
+                    ForeColor =0
+                    Name ="lblPage"
+                    Caption ="Page 1 / 1"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x279dab5c40ee114e91bf424c5770243a
+                    End
+                    LayoutCachedLeft =9420
+                    LayoutCachedTop =3460
+                    LayoutCachedWidth =10485
+                    LayoutCachedHeight =3780
+                    ThemeFontIndex =-1
+                    ForeTint =100.0
+                End
+                Begin CommandButton
+                    Enabled = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =7695
+                    Top =3360
+                    Width =1600
+                    Height =460
+                    FontSize =10
+                    TabIndex =19
+                    ForeColor =0
+                    Name ="cmdNext"
+                    Caption ="Next | بعدی"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x178d641c489f5f4b82b26d54c1a66d02
+                    End
+
+                    LayoutCachedLeft =7695
+                    LayoutCachedTop =3360
+                    LayoutCachedWidth =9295
+                    LayoutCachedHeight =3820
+                    ForeTint =100.0
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    Enabled = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =5895
+                    Top =3360
+                    Width =1600
+                    Height =460
+                    FontSize =10
+                    TabIndex =20
+                    ForeColor =0
+                    Name ="cmdLast"
+                    Caption ="Last | انتها"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x292851f532b52843b1f6b80b5950c602
+                    End
+
+                    LayoutCachedLeft =5895
+                    LayoutCachedTop =3360
+                    LayoutCachedWidth =7495
+                    LayoutCachedHeight =3820
+                    ForeTint =100.0
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin Rectangle
+                    Visible = NotDefault
+                    BackStyle =1
+                    OverlapFlags =223
+                    Width =60
+                    Height =60
+                    BackColor =15132391
+                    Name ="Box47"
+                    GUID = Begin
+                        0x3434b5d676eeb94d85f5b6db516ecac4
+                    End
+                    LayoutCachedWidth =60
+                    LayoutCachedHeight =60
+                    BackThemeColorIndex =3
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =1815
+                    Top =1940
+                    Width =1900
+                    Height =460
+                    FontSize =10
+                    TabIndex =10
+                    ForeColor =4943891
+                    Name ="cmdDescending"
+                    Caption ="Descending"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x0977de4dfae0754eb9673651bbbf26e3
+                    End
+
+                    LayoutCachedLeft =1815
+                    LayoutCachedTop =1940
+                    LayoutCachedWidth =3715
+                    LayoutCachedHeight =2400
+                    ForeThemeColorIndex =-1
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    ReadingOrder =2
+                    Left =1875
+                    Top =2570
+                    Width =1800
+                    Height =460
+                    FontSize =10
+                    TabIndex =15
+                    ForeColor =4943891
+                    Name ="cmdAscending"
+                    Caption ="Ascending"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xcabc3d4a355cb74b93c00c58585f34b7
+                    End
+
+                    LayoutCachedLeft =1875
+                    LayoutCachedTop =2570
+                    LayoutCachedWidth =3675
+                    LayoutCachedHeight =3030
+                    ForeThemeColorIndex =-1
+                    UseTheme =0
+                    Gradient =0
+                    BackColor =16777215
+                    BackThemeColorIndex =-1
+                    BorderColor =14475734
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    RowSourceTypeInt =1
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    IMESentenceMode =3
+                    ColumnCount =2
+                    ListWidth =2750
+                    Left =3855
+                    Top =1940
+                    Width =2750
+                    Height =420
+                    FontSize =10
+                    TabIndex =9
+                    BorderColor =14475734
+                    GUID = Begin
+                        0x64a1ea22311d184fb74548f01adecd6e
+                    End
+                    Name ="cboSort"
+                    RowSourceType ="Value List"
+                    RowSource ="ReportID;ID;ReportDate;Date;JalaliDate;Jalali Date;LocationTag;Location tag;Depa"
+                        "rtmentName;Department;DescriptionSort;Description;ProjectName;Project;ActualStar"
+                        "t;Actual start;PriorityID;Priority;Progress;Progress %;WorkOrderNumber;WO no.;Pe"
+                        "rmitNumber;Permit no."
+                    ColumnWidths ="0;2510"
+                    FontName ="Tahoma"
+
+                    LayoutCachedLeft =3855
+                    LayoutCachedTop =1940
+                    LayoutCachedWidth =6605
+                    LayoutCachedHeight =2360
+                    ThemeFontIndex =-1
+                    BorderThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =247
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    Left =3885
+                    Top =1680
+                    Width =1100
+                    Height =300
+                    FontSize =10
+                    ForeColor =3158558
+                    Name ="lblSort"
+                    Caption ="Sort by"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xf05b9cc7b7a156498e62275099b506e1
+                    End
+                    LayoutCachedLeft =3885
+                    LayoutCachedTop =1680
+                    LayoutCachedWidth =4985
+                    LayoutCachedHeight =1980
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    Left =13102
+                    Top =1620
+                    Width =1495
+                    Height =300
+                    FontSize =10
+                    ForeColor =3158558
+                    Name ="lblPriority"
+                    Caption ="Priority"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xa15f5d1e87800f4284567191feefecb1
+                    End
+                    LayoutCachedLeft =13102
+                    LayoutCachedTop =1620
+                    LayoutCachedWidth =14597
+                    LayoutCachedHeight =1920
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    OverlapFlags =87
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    IMESentenceMode =3
+                    ColumnCount =2
+                    Left =13106
+                    Top =1920
+                    Width =1495
+                    Height =420
+                    FontSize =10
+                    TabIndex =21
+                    BorderColor =14475734
+                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"510\""
+                    GUID = Begin
+                        0x071169f62681a64795d0f805671c00eb
+                    End
+                    Name ="cboPriority"
+                    RowSourceType ="Table/Query"
+                    RowSource ="SELECT PriorityID, PriorityName FROM Priority ORDER BY PriorityID; "
+                    ColumnWidths ="0;1900"
+                    FontName ="Tahoma"
+                    BaseInfo ="\"SELECT PriorityID, PriorityName FROM Priority ORDER BY PriorityID; \";\"Priori"
+                        "ty\";\"\";\"PriorityID\";\"PriorityName\";\"PrimaryKey\""
+
+                    LayoutCachedLeft =13106
+                    LayoutCachedTop =1920
+                    LayoutCachedWidth =14601
+                    LayoutCachedHeight =2340
+                    ThemeFontIndex =-1
+                    BorderThemeColorIndex =-1
+                End
+                Begin Label
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    Left =16044
+                    Top =1620
+                    Width =1110
+                    Height =300
+                    FontSize =10
+                    ForeColor =3158558
+                    Name ="lblProgress"
+                    Caption ="Progress %"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x90269a9e7047d6479683c97c60d7ac2b
+                    End
+                    LayoutCachedLeft =16044
+                    LayoutCachedTop =1620
+                    LayoutCachedWidth =17154
+                    LayoutCachedHeight =1920
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin TextBox
+                    OverlapFlags =87
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    IMESentenceMode =3
+                    Left =16067
+                    Top =1920
+                    Width =1080
+                    Height =420
+                    FontSize =10
+                    TabIndex =22
+                    BorderColor =14475734
+                    ForeColor =3484194
+                    Name ="txtProgressFilter"
+                    FontName ="Tahoma"
+                    ControlTipText ="Filter by an exact whole percentage, for example 45 or 45%."
+                    GUID = Begin
+                        0x4219f1f1cf95b54ab8663c12ee801d08
+                    End
+
+                    LayoutCachedLeft =16067
+                    LayoutCachedTop =1920
+                    LayoutCachedWidth =17147
+                    LayoutCachedHeight =2340
+                    BorderThemeColorIndex =-1
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =2
+                    ForeTint =100.0
+                    ForeShade =50.0
+                End
+                Begin Label
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    TextAlign =1
+                    ReadingOrder =2
+                    Left =14798
+                    Top =1620
+                    Width =1045
+                    Height =300
+                    FontSize =10
+                    ForeColor =3158558
+                    Name ="lblActionList"
+                    Caption ="ActionList"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x0dbc4d21b859b843af328dc5db5c72a3
+                    End
+                    LayoutCachedLeft =14798
+                    LayoutCachedTop =1620
+                    LayoutCachedWidth =15843
+                    LayoutCachedHeight =1920
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    RowSourceTypeInt =1
+                    OverlapFlags =87
+                    TextFontCharSet =0
+                    TextAlign =3
+                    ReadingOrder =2
+                    IMESentenceMode =3
+                    ColumnCount =2
+                    Left =14809
+                    Top =1920
+                    Width =1050
+                    Height =420
+                    FontSize =10
+                    TabIndex =23
+                    BorderColor =14475734
+                    GUID = Begin
+                        0x8af2a00b57f1b14c85f917a51130716d
+                    End
+                    Name ="cboActionList"
+                    RowSourceType ="Value List"
+                    RowSource ="0;All;-1;Yes;1;No"
+                    ColumnWidths ="0;1600"
+                    DefaultValue ="0"
+                    FontName ="Tahoma"
+
+                    LayoutCachedLeft =14809
+                    LayoutCachedTop =1920
+                    LayoutCachedWidth =15859
+                    LayoutCachedHeight =2340
+                    ThemeFontIndex =-1
+                    BorderThemeColorIndex =-1
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    TextAlign =2
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =12045
+                    Top =480
+                    Width =1260
+                    Height =315
+                    FontSize =12
+                    FontWeight =500
+                    TabIndex =24
+                    BorderColor =16777215
+                    ForeColor =16777215
+                    Name ="Text56"
+                    ControlSource ="=Date()"
+                    Format ="yyyy/mm/dd"
+                    GUID = Begin
+                        0xaa62d3a9f15a8941a36a975de26f56aa
+                    End
+
+                    LayoutCachedLeft =12045
+                    LayoutCachedTop =480
+                    LayoutCachedWidth =13305
+                    LayoutCachedHeight =795
+                    BorderShade =100.0
+                    ForeThemeColorIndex =1
+                    ForeTint =100.0
+                    Begin
+                        Begin Label
+                            OverlapFlags =215
+                            TextFontCharSet =0
+                            TextFontFamily =2
+                            Left =11055
+                            Top =480
+                            Width =930
+                            Height =315
+                            FontWeight =700
+                            ForeColor =16777215
+                            Name ="Label57"
+                            Caption ="Today:"
+                            FontName ="Sitka Small"
+                            GUID = Begin
+                                0x097c123cd1f8a349a8acbf50d96c4a89
+                            End
+                            LayoutCachedLeft =11055
+                            LayoutCachedTop =480
+                            LayoutCachedWidth =11985
+                            LayoutCachedHeight =795
+                            ThemeFontIndex =-1
+                            ForeThemeColorIndex =1
+                            ForeTint =100.0
+                        End
+                    End
+                End
+                Begin Rectangle
+                    Visible = NotDefault
+                    SpecialEffect =0
+                    OldBorderStyle =3
+                    OverlapFlags =215
+                    BorderLineStyle =2
+                    Width =60
+                    Height =60
+                    BorderColor =16777215
+                    Name ="Box58"
+                    GUID = Begin
+                        0xb76e8a240135204796fffbe873842b8f
+                    End
+                    LayoutCachedWidth =60
+                    LayoutCachedHeight =60
+                    BorderShade =100.0
+                End
+            End
+        End
+        Begin Section
+            Height =10380
+            BackColor =16119795
+            Name ="Detail"
+            GUID = Begin
+                0xa70c6eb214574e499ebfe8c694a51c11
+            End
+            AlternateBackColor =15921906
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            Begin
+                Begin Subform
+                    OverlapFlags =85
+                    Left =2880
+                    Width =18900
+                    Height =6075
+                    BorderColor =14475734
+                    Name ="subReports"
+                    SourceObject ="Form.Report Grid"
+                    GUID = Begin
+                        0x985d121fa905c942bd54946b625f5b21
+                    End
+
+                    LayoutCachedLeft =2880
+                    LayoutCachedTop =4080
+                    LayoutCachedWidth =21780
+                    LayoutCachedHeight =10155
+                    BorderThemeColorIndex =-1
+                End
+            End
+        End
+        Begin FormFooter
+            Height =0
+            Name ="ReportFooter"
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+Private Type GridScrollInfo
+    cbSize As Long
+    mask As Long
+    minimum As Long
+    maximum As Long
+    page As Long
+    position As Long
+    trackPosition As Long
+End Type
+
+Private Type GridWindowRect
+    left As Long
+    top As Long
+    right As Long
+    bottom As Long
+End Type
+
+Private Declare PtrSafe Function GetWindow Lib "user32" (ByVal window As LongPtr, ByVal relation As Long) As LongPtr
+Private Declare PtrSafe Function GetClassName Lib "user32" Alias "GetClassNameW" (ByVal window As LongPtr, ByVal buffer As LongPtr, ByVal capacity As Long) As Long
+Private Declare PtrSafe Function GetClientRect Lib "user32" (ByVal window As LongPtr, ByRef area As GridWindowRect) As Long
+Private Declare PtrSafe Function GetScrollInfo Lib "user32" (ByVal window As LongPtr, ByVal bar As Long, ByRef info As GridScrollInfo) As Long
+Private Declare PtrSafe Function SendMessage Lib "user32" Alias "SendMessageW" (ByVal window As LongPtr, ByVal message As Long, ByVal command As LongPtr, ByVal source As LongPtr) As LongPtr
+
+Private Const FirstChild As Long = 5
+Private Const NextSibling As Long = 2
+Private Const ScrollBarControl As Long = 2
+Private Const ScrollRangePagePosition As Long = 7
+Private Const HorizontalScroll As Long = &H114
+Private Const ThumbPosition As Long = 4
+
+Private activeCriteria As String
+Private headerCriteria As String
+Private activeSort As String
+Private sortDescending As Boolean
+Private currentPage As Long
+Private matchingRows As Long
+Private rowsPerPage As Long
+Private pageFirstValue As Variant
+Private pageLastValue As Variant
+Private pageFirstID As Long
+Private pageLastID As Long
+Private loadingPage As Boolean
+Private headerLayout As Collection
+Private headerDesignWidth As Long
+Private resizingHeader As Boolean
+Private lastHeaderWidth As Long
+Private lastHeaderHeight As Long
+
+
+
+Private Sub Form_Load()
+    Me.cboActionList = 0
+    Me.cboSort = "ReportDate"
+    Me.cboPageSize = 50
+    activeSort = "ReportDate"
+    sortDescending = True
+    rowsPerPage = 50
+
+    Me.subReports.Form.RowHeight = 660
+    RecentDays 30
+    DoCmd.Maximize
+    FitHeaderRTL
+    PositionGridAtRight
+End Sub
+
+Private Sub Form_Resize()
+    FitHeaderRTL
+End Sub
+
+Public Function ApplyFilters() As Boolean
+    On Error GoTo Failed
+    Dim criteria As String, searchValue As String, textCriteria As String
+    Dim fieldName As Variant, progressValue As Variant
+    If Len(Nz(Me.txtFrom, "")) > 0 And Not IsDate(Me.txtFrom) Then
+        MsgBox "تاريخ شروع معتبر نيست.", vbExclamation, "بررسي تاريخ"
+        Me.txtFrom.SetFocus
+        Exit Function
+    End If
+    If Len(Nz(Me.txtTo, "")) > 0 And Not IsDate(Me.txtTo) Then
+        MsgBox "تاريخ پايان معتبر نيست.", vbExclamation, "بررسي تاريخ"
+        Me.txtTo.SetFocus
+        Exit Function
+    End If
+    If IsDate(Me.txtFrom) And IsDate(Me.txtTo) Then
+        If dateValue(Me.txtFrom) > dateValue(Me.txtTo) Then
+            MsgBox "تاريخ شروع بايد قبل از تاريخ پايان باشد.", vbExclamation, "بررسي بازه"
+            Exit Function
+        End If
+    End If
+    If IsDate(Me.txtFrom) Then criteria = "[ReportDate]>=#" & Format(dateValue(Me.txtFrom), "mm\/dd\/yyyy") & "#"
+    If IsDate(Me.txtTo) Then AppendCriterion criteria, "[ReportDate]<#" & Format(DateAdd("d", 1, dateValue(Me.txtTo)), "mm\/dd\/yyyy") & "#"
+    If Not IsNull(Me.cboDepartment) Then AppendCriterion criteria, "[DepartmentID]=" & CLng(Me.cboDepartment)
+    If Not IsNull(Me.cboPriority) Then AppendCriterion criteria, "[PriorityID]=" & CLng(Me.cboPriority)
+    If Not TryProgressPercent(Me.txtProgressFilter, progressValue) Then
+        MsgBox "درصد پيشرفت بايد عددي صحيح بين ? تا ??? باشد.", vbExclamation, "بررسي فيلتر"
+        Me.txtProgressFilter.SetFocus
+        Exit Function
+    End If
+    If Not IsNull(progressValue) Then AppendCriterion criteria, "[Progress]=" & Trim$(Str$(CDbl(progressValue) / 100))
+    Select Case CLng(Nz(Me.cboActionList, 0))
+        Case -1: AppendCriterion criteria, "[ActionList]=True"
+        Case 1: AppendCriterion criteria, "[ActionList]=False"
+    End Select
+    searchValue = Trim(Nz(Me.txtSearch, ""))
+    If Len(searchValue) > 0 Then
+        searchValue = Replace(searchValue, "'", "''")
+        For Each fieldName In Array("Description", "WorkOrderNumber", "PermitNumber", "LocationTag", "DepartmentName", "ProjectName", "PriorityName")
+            If Len(textCriteria) > 0 Then textCriteria = textCriteria & " OR "
+            textCriteria = textCriteria & "InStr(1,Nz([" & fieldName & "],''),'" & searchValue & "',1)>0"
+        Next fieldName
+        AppendCriterion criteria, "(" & textCriteria & ")"
+    End If
+    activeCriteria = criteria
+    RefreshGrid
+    ApplyFilters = True
+    Exit Function
+Failed:
+    MsgBox Err.Description, vbExclamation, "Filter"
+End Function
+
+Private Sub AppendCriterion(ByRef criteria As String, ByVal newCriterion As String)
+    If Len(criteria) > 0 Then criteria = criteria & " AND "
+    criteria = criteria & newCriterion
+End Sub
+
+Public Sub ClearFilters()
+    Me.txtFrom = Null
+    Me.txtTo = Null
+    Me.txtSearch = Null
+    Me.cboDepartment = Null
+    Me.cboPriority = Null
+    Me.txtProgressFilter = Null
+    Me.cboActionList = 0
+    activeCriteria = ""
+    headerCriteria = ""
+    RefreshGrid
+End Sub
+
+Public Sub RecentDays(ByVal numberOfDays As Long)
+    If numberOfDays < 1 Then Exit Sub
+    Me.txtFrom = DateAdd("d", 1 - numberOfDays, Date)
+    Me.txtTo = Date
+    ApplyFilters
+End Sub
+
+Public Sub SortGrid(ByVal descending As Boolean)
+    Dim requestedField As String
+    requestedField = Nz(Me.cboSort, "ReportDate")
+    If requestedField = "JalaliDate" Then requestedField = "ReportDate"
+    Select Case requestedField
+        Case "ReportDate", "WorkOrderNumber", "PermitNumber", "LocationTag", "DepartmentName", "ProjectName", "ActualStart", "PriorityID", "Progress", "DescriptionSort", "ReportID"
+        Case Else
+            Exit Sub
+    End Select
+    activeSort = requestedField
+    sortDescending = descending
+    RefreshGrid
+End Sub
+
+Private Function SortClause(Optional ByVal reverse As Boolean = False) As String
+    Dim descending As Boolean
+    descending = sortDescending Xor reverse
+    SortClause = "[" & activeSort & "]" & IIf(descending, " DESC", " ASC")
+    If activeSort <> "ReportID" Then SortClause = SortClause & ", [ReportID]" & IIf(reverse, " ASC", " DESC")
+End Function
+
+Private Function WhereClause(Optional ByVal extraCriteria As String = "") As String
+    Dim criteria As String
+    criteria = activeCriteria
+    If Len(headerCriteria) > 0 Then AppendCriterion criteria, "(" & headerCriteria & ")"
+    If Len(extraCriteria) > 0 Then AppendCriterion criteria, "(" & extraCriteria & ")"
+    If Len(criteria) > 0 Then WhereClause = " WHERE " & criteria
+End Function
+
+Private Function SqlLiteral(ByVal value As Variant) As String
+    Select Case activeSort
+        Case "Progress"
+            SqlLiteral = Trim$(Str$(CDbl(value)))
+        Case "ReportID", "PriorityID"
+            SqlLiteral = CStr(CLng(value))
+        Case "ReportDate", "ActualStart"
+            SqlLiteral = "#" & Format(CDate(value), "mm\/dd\/yyyy hh\:nn\:ss") & "#"
+        Case Else
+            SqlLiteral = "'" & Replace(CStr(value), "'", "''") & "'"
+    End Select
+End Function
+
+Private Function BoundaryCriteria(ByVal forward As Boolean) As String
+    Dim value As Variant, ReportID As Long, fieldExpression As String
+    Dim valueComparison As String, idComparison As String, equalGroup As String
+    If forward Then
+        value = pageLastValue
+        ReportID = pageLastID
+        idComparison = "<"
+    Else
+        value = pageFirstValue
+        ReportID = pageFirstID
+        idComparison = ">"
+    End If
+    fieldExpression = "[" & activeSort & "]"
+    If activeSort = "ReportID" Then
+        If sortDescending Xor Not forward Then valueComparison = "<" Else valueComparison = ">"
+        BoundaryCriteria = "[ReportID]" & valueComparison & ReportID
+        Exit Function
+    End If
+    If IsNull(value) Then
+        equalGroup = fieldExpression & " Is Null AND [ReportID]" & idComparison & ReportID
+        If sortDescending Xor forward Then
+            BoundaryCriteria = fieldExpression & " Is Not Null OR (" & equalGroup & ")"
+        Else
+            BoundaryCriteria = equalGroup
+        End If
+    Else
+        If sortDescending Xor Not forward Then valueComparison = "<" Else valueComparison = ">"
+        equalGroup = fieldExpression & "=" & SqlLiteral(value) & " AND [ReportID]" & idComparison & ReportID
+        BoundaryCriteria = fieldExpression & valueComparison & SqlLiteral(value) & " OR (" & equalGroup & ")"
+        If sortDescending Xor Not forward Then BoundaryCriteria = BoundaryCriteria & " OR " & fieldExpression & " Is Null"
+    End If
+End Function
+
+Private Sub CountMatchingRows()
+    Dim records As DAO.Recordset
+    Set records = CurrentDb.OpenRecordset("SELECT Count(*) AS Total FROM qryDailyReportGrid" & WhereClause(), dbOpenSnapshot)
+    matchingRows = records!Total
+    records.Close
+End Sub
+
+Private Sub LoadPage(ByVal sql As String)
+    On Error GoTo Failed
+    Dim records As DAO.Recordset
+    loadingPage = True
+    With Me.subReports.Form
+        .FilterOn = False
+        .Filter = headerCriteria
+        .OrderByOn = False
+        .OrderBy = ""
+        CurrentDb.QueryDefs("qryDailyReportPage").sql = sql
+        .RecordSource = "qryDailyReportPage"
+        .FilterOn = (Len(headerCriteria) > 0)
+        Set records = .RecordsetClone
+        If Not (records.BOF And records.EOF) Then
+            records.MoveFirst
+            pageFirstID = records!ReportID
+            pageFirstValue = records.fields(activeSort).value
+            records.MoveLast
+            pageLastID = records!ReportID
+            pageLastValue = records.fields(activeSort).value
+        Else
+            pageFirstID = 0
+            pageLastID = 0
+        End If
+        records.Close
+    End With
+    Me.subReports.SetFocus
+    UpdateCount
+    loadingPage = False
+    Exit Sub
+Failed:
+    loadingPage = False
+    Err.Raise Err.Number, "LoadPage", Err.Description
+End Sub
+
+Public Sub FirstPage()
+    currentPage = 1
+    LoadPage "SELECT TOP " & rowsPerPage & " * FROM qryDailyReportGrid" & WhereClause() & " ORDER BY " & SortClause()
+End Sub
+
+Public Sub NextPage()
+    If currentPage >= PageCount() Then Exit Sub
+    Dim boundary As String
+    boundary = BoundaryCriteria(True)
+    currentPage = currentPage + 1
+    LoadPage "SELECT TOP " & rowsPerPage & " * FROM qryDailyReportGrid" & WhereClause(boundary) & " ORDER BY " & SortClause()
+End Sub
+
+Public Sub PreviousPage()
+    If currentPage <= 1 Then Exit Sub
+    Dim boundary As String
+    boundary = BoundaryCriteria(False)
+    currentPage = currentPage - 1
+    LoadPage "SELECT * FROM (SELECT TOP " & rowsPerPage & " * FROM qryDailyReportGrid" & WhereClause(boundary) & " ORDER BY " & SortClause(True) & ") AS PreviousRows ORDER BY " & SortClause()
+End Sub
+
+Public Sub LastPage()
+    Dim lastPageSize As Long
+    currentPage = PageCount()
+    lastPageSize = matchingRows Mod rowsPerPage
+    If lastPageSize = 0 Then lastPageSize = rowsPerPage
+    LoadPage "SELECT * FROM (SELECT TOP " & lastPageSize & " * FROM qryDailyReportGrid" & WhereClause() & " ORDER BY " & SortClause(True) & ") AS LastRows ORDER BY " & SortClause()
+End Sub
+
+Public Function PageCount() As Long
+    PageCount = (matchingRows + rowsPerPage - 1) \ rowsPerPage
+    If PageCount < 1 Then PageCount = 1
+End Function
+
+Public Property Get TotalRows() As Long
+    TotalRows = matchingRows
+End Property
+
+Public Property Get PageNumber() As Long
+    PageNumber = currentPage
+End Property
+
+Public Sub SetPageSize(ByVal newSize As Long)
+    If newSize <> 50 And newSize <> 100 And newSize <> 200 Then Exit Sub
+    rowsPerPage = newSize
+    Me.cboPageSize = newSize
+    RefreshGrid
+End Sub
+
+Public Sub RefreshGrid(Optional ByVal savedID As Long = 0)
+    Dim records As DAO.Recordset
+    CountMatchingRows
+    FirstPage
+    Me.cboDepartment.Requery
+    If savedID > 0 And matchingRows > 0 Then
+        Set records = Me.subReports.Form.RecordsetClone
+        records.FindFirst "[ReportID]=" & savedID
+        If Not records.NoMatch Then Me.subReports.Form.Bookmark = records.Bookmark
+        records.Close
+    End If
+End Sub
+
+Public Sub UpdateCount()
+    Dim firstRow As Long, lastRow As Long
+    If matchingRows > 0 Then firstRow = (currentPage - 1) * rowsPerPage + 1
+    lastRow = currentPage * rowsPerPage
+    If lastRow > matchingRows Then lastRow = matchingRows
+    Me.lblCount.Caption = firstRow & " - " & lastRow & " / " & matchingRows & " reports"
+    Me.lblPage.Caption = "Page " & currentPage & " / " & PageCount()
+    Me.cmdFirst.Enabled = currentPage > 1
+    Me.cmdPrevious.Enabled = currentPage > 1
+    Me.cmdNext.Enabled = currentPage < PageCount()
+    Me.cmdLast.Enabled = currentPage < PageCount()
+End Sub
+
+Private Sub Form_Timer()
+    FitHeaderRTL
+    SyncGridActions
+End Sub
+
+Public Sub SyncGridActions()
+    On Error GoTo Finished
+    Dim requestedOrder As String, fieldName As String, parts As Variant
+    If loadingPage Or Len(activeSort) = 0 Then Exit Sub
+    Dim requestedFilter As String
+    If Me.subReports.Form.FilterOn Then requestedFilter = NormalizeHeaderFilter(Nz(Me.subReports.Form.Filter, ""))
+    If requestedFilter <> headerCriteria Then
+        headerCriteria = requestedFilter
+        RefreshGrid
+        Exit Sub
+    End If
+    If Not Me.subReports.Form.OrderByOn Then Exit Sub
+    requestedOrder = Me.subReports.Form.OrderBy
+    fieldName = Trim(Split(requestedOrder, ",")(0))
+    fieldName = Replace(Replace(fieldName, "[", ""), "]", "")
+    fieldName = Replace(Replace(fieldName, " DESC", "", , , vbTextCompare), " ASC", "", , , vbTextCompare)
+    parts = Split(fieldName, ".")
+    fieldName = parts(UBound(parts))
+    If left(fieldName, 3) = "col" Then fieldName = Mid(fieldName, 4)
+    If fieldName = "Description" Then fieldName = "DescriptionSort"
+    If fieldName = "PriorityName" Then fieldName = "PriorityID"
+    If fieldName = "JalaliDate" Then fieldName = "ReportDate"
+    Select Case fieldName
+        Case "ReportDate", "WorkOrderNumber", "PermitNumber", "LocationTag", "DepartmentName", "ProjectName", "ActualStart", "PriorityID", "Progress", "DescriptionSort", "ReportID"
+            Me.cboSort = fieldName
+            SortGrid (InStr(1, requestedOrder, "DESC", vbTextCompare) > 0)
+        Case Else
+            Me.subReports.Form.OrderByOn = False
+    End Select
+Finished:
+End Sub
+
+Private Sub cmdAdd_Click()
+    DoCmd.OpenForm "Report Entry", , , , , acDialog, "NEW"
+End Sub
+Private Sub cmdFilter_Click()
+    ApplyFilters
+End Sub
+Private Sub cmdClear_Click()
+    ClearFilters
+End Sub
+Private Sub cmdToday_Click()
+    RecentDays 1
+End Sub
+Private Sub cmdLastTwo_Click()
+    RecentDays 2
+End Sub
+Private Sub cmdLastSeven_Click()
+    RecentDays 7
+End Sub
+Private Sub cmdAscending_Click()
+    SortGrid False
+End Sub
+Private Sub cmdDescending_Click()
+    SortGrid True
+End Sub
+Private Sub cmdRefresh_Click()
+    RefreshGrid
+End Sub
+Private Sub cmdFirst_Click()
+    FirstPage
+End Sub
+Private Sub cmdPrevious_Click()
+    PreviousPage
+End Sub
+Private Sub cmdNext_Click()
+    NextPage
+End Sub
+Private Sub cmdLast_Click()
+    LastPage
+End Sub
+Private Sub cboPageSize_AfterUpdate()
+    SetPageSize CLng(Me.cboPageSize)
+End Sub
+Private Sub cmdDepartments_Click()
+    DoCmd.OpenForm "Departments", , , , , acDialog
+    RefreshGrid
+End Sub
+Private Sub cmdProjects_Click()
+    DoCmd.OpenForm "Projects", , , , , acDialog
+    RefreshGrid
+End Sub
+Private Sub cmdHelp_Click()
+    MsgBox "براي ثبت گزارش، Add new report را بزنيد. براي ويرايش روي رديف دوبار کليک کنيد." & vbCrLf & _
+        "تاريخ و جست‌وجو را وارد کنيد و Apply filters را بزنيد. Today فقط امروز است؛ Last two days امروز و ديروز و Last seven days امروز و شش روز قبل را نشان مي‌دهد." & vbCrLf & _
+        "براي مرتب‌سازي همه نتايج، ستون را در Sort by انتخاب کنيد و Ascending يا Descending را بزنيد." & vbCrLf & _
+        "با First، Previous، Next و Last بين صفحه‌ها برويد. تعداد رديف هر صفحه ??، ??? يا ??? است." & vbCrLf & _
+        "Jalali Date به‌صورت خودکار از تاريخ گزارش محاسبه مي‌شود." & vbCrLf & _
+        "Save & close: ذخيره و بستن. Save & add another: ذخيره و آماده‌سازي گزارش بعدي." & vbCrLf & _
+        "Refresh تغييرات همکاران را مي‌خواند و به صفحه اول بازمي‌گردد. اطلاعات ثبت‌کننده و آخرين ويرايش در پايگاه داده نگهداري مي‌شود.", vbInformation, "راهنماي گزارش روزانه"
+End Sub
+
+
+
+Private Sub FitHeaderRTL()
+    Dim wide As Long, tall As Long, edge As Long, rowTop As Long
+    Dim index As Long, itemWidth As Long, itemName As String
+    Dim fields As Variant, labels As Variant, widths As Variant, commands As Variant
+    If resizingHeader Then Exit Sub
+    wide = Me.InsideWidth
+    tall = Me.InsideHeight
+    If wide <= 0 Or tall <= 0 Then Exit Sub
+    If wide = lastHeaderWidth And tall = lastHeaderHeight Then Exit Sub
+    resizingHeader = True
+    On Error GoTo Finished
+    If wide < 7200 Then wide = 7200
+    If wide > 31000 Then wide = 31000
+    Me.banner.Move 0, 0, wide, 900
+    Me.lblTitle.Move 2880, 30, wide - 3060, 470
+    Me.lblSubtitle.Move 2880, 530, wide - 3060, 330
+    Me.cmdAdd.Move 150, 225, 2400, 450
+    Me.Text56.Visible = (wide >= 12800)
+    Me.Label57.Visible = Me.Text56.Visible
+    If Me.Text56.Visible Then
+        Me.Text56.Move 3830, 320, 1500, 345
+        Me.Label57.Move 2800, 320, 990, 345
+        Me.lblTitle.Move 5500, 30, wide - 5680, 470
+        Me.lblSubtitle.Move 5500, 530, wide - 5680, 330
+    End If
+    Me.lblSort.Move 240, 990, 3070, 280
+    Me.cboSort.Move 240, 1275, 3070, 390
+    Me.cmdAscending.Move 240, 1740, 1470, 440
+    Me.cmdDescending.Move 1780, 1740, 1530, 440
+    fields = Array("txtSearch", "cboDepartment", "txtFrom", "txtTo", "cboPriority", "cboActionList", "txtProgressFilter")
+    labels = Array("lblSearch", "lblDepartment", "lblFrom", "lblTo", "lblPriority", "lblActionList", "lblProgress")
+    widths = Array(2700, 1850, 1560, 1560, 1450, 1320, 1320)
+    edge = wide - 150
+    rowTop = 990
+    For index = 0 To UBound(fields)
+        itemWidth = widths(index)
+        If edge - itemWidth < 3590 Then
+            edge = wide - 150
+            rowTop = rowTop + 750
+        End If
+        Me.Controls(labels(index)).Move edge - itemWidth, rowTop, itemWidth, 280
+        Me.Controls(fields(index)).Move edge - itemWidth, rowTop + 285, itemWidth, 390
+        edge = edge - itemWidth - 90
+    Next
+    commands = Array("cmdFilter", "cmdClear", "cmdToday", "cmdLastTwo", "cmdLastSeven")
+    widths = Array(1580, 1520, 1250, 1620, 1690)
+    rowTop = rowTop + 750
+    edge = wide - 150
+    For index = 0 To UBound(commands)
+        PlaceTool CStr(commands(index)), CLng(widths(index)), wide, edge, rowTop, 3590
+    Next
+    rowTop = rowTop + 510
+    edge = wide - 150
+    commands = Array("lblRows", "cboPageSize", "lblCount", "cmdFirst", "cmdPrevious", "lblPage", "cmdNext", "cmdLast", "cmdRefresh", "cmdPrintReports", "cmdExportExcel")
+    widths = Array(1550, 900, 2250, 1490, 1750, 1160, 1480, 1480, 1380, 1580, 1580)
+    For index = 0 To UBound(commands)
+        PlaceTool CStr(commands(index)), CLng(widths(index)), wide, edge, rowTop
+    Next
+    rowTop = rowTop + 510
+    Dim gridHeight As Long
+    gridHeight = tall - rowTop - 150
+    If gridHeight < 1200 Then gridHeight = 1200
+    Me.Section(acHeader).Height = rowTop
+    Me.subReports.Move 150, 0, wide - 300, gridHeight
+    Me.Width = wide
+    Me.Section(acDetail).Height = gridHeight
+    lastHeaderWidth = Me.InsideWidth
+    lastHeaderHeight = Me.InsideHeight
+Finished:
+    resizingHeader = False
+End Sub
+
+Private Sub PlaceTool(ByVal controlName As String, ByVal itemWidth As Long, ByVal wide As Long, ByRef edge As Long, ByRef rowTop As Long, Optional ByVal margin As Long = 150)
+    If edge - itemWidth < margin Then
+        edge = wide - 150
+        rowTop = rowTop + 495
+    End If
+    Me.Controls(controlName).Move edge - itemWidth, rowTop, itemWidth, 440
+    edge = edge - itemWidth - 75
+End Sub
+
+
+Public Function NormalizeHeaderFilter(ByVal expression As String) As String
+    Dim position As Long, closing As Long, character As String
+    Dim quotedBy As String, token As String, output As String
+    position = 1
+    Do While position <= Len(expression)
+        character = Mid$(expression, position, 1)
+        If Len(quotedBy) > 0 Then
+            output = output & character
+            If character = quotedBy Then
+                If Mid$(expression, position + 1, 1) = quotedBy Then
+                    position = position + 1
+                    output = output & quotedBy
+                Else
+                    quotedBy = ""
+                End If
+            End If
+        ElseIf character = "'" Or character = Chr$(34) Then
+            quotedBy = character
+            output = output & character
+        ElseIf character = "[" Then
+            closing = InStr(position + 1, expression, "]")
+            If closing > 0 Then
+                token = LCase$(Mid$(expression, position + 1, closing - position - 1))
+                If (token = "qrydailyreportgrid" Or token = "qrydailyreportpage" Or token = "lastrows" Or token = "previousrows") And Mid$(expression, closing + 1, 1) = "." Then
+                    position = closing + 1
+                Else
+                    output = output & character
+                End If
+            Else
+                output = output & character
+            End If
+        Else
+            output = output & character
+        End If
+        position = position + 1
+    Loop
+    NormalizeHeaderFilter = output
+End Function
+
+Private Sub cmdPrintReports_Click()
+    OpenDailyPrint
+End Sub
+
+Public Function OpenDailyPrint() As Boolean
+    On Error GoTo Failed
+    SyncGridActions
+    CountMatchingRows
+    If matchingRows = 0 Then
+        MsgBox "There are no reports to print for the active filters.", vbInformation, "Print reports"
+        Exit Function
+    End If
+    DoCmd.OpenReport "Daily Reports Print", acViewReport
+    OpenDailyPrint = True
+    Exit Function
+Failed:
+    MsgBox Err.Description, vbExclamation, "Print reports"
+End Function
+
+Public Function PrintReportSql(Optional ByVal columns As String = "*") As String
+    PrintReportSql = "SELECT " & columns & " FROM qryDailyReportGrid" & WhereClause() & " ORDER BY " & SortClause()
+End Function
+
+Private Sub cmdExportExcel_Click()
+    On Error GoTo Failed
+    Dim picker As Object, filePath As String, folder As String, stamp As String, suffix As Long
+    SyncGridActions
+    CountMatchingRows
+    If matchingRows = 0 Then
+        MsgBox "There are no reports to export for the active filters.", vbInformation, "Export Excel"
+        Exit Sub
+    End If
+    Set picker = Application.FileDialog(4)
+    picker.title = "Choose a folder for the Excel export"
+    If picker.Show <> -1 Then Exit Sub
+    folder = picker.SelectedItems(1)
+    If right$(folder, 1) <> "\" Then folder = folder & "\"
+    stamp = folder & "Maintenance Daily Reports - " & Format$(Now(), "yyyymmdd-hhnnss")
+    filePath = stamp & ".xlsx"
+    Do While Len(Dir$(filePath, vbNormal Or vbReadOnly Or vbHidden Or vbSystem)) > 0
+        suffix = suffix + 1
+        filePath = stamp & "-" & suffix & ".xlsx"
+    Loop
+    ExportFilteredExcel filePath
+    MsgBox CStr(matchingRows) & " reports exported to:" & vbCrLf & filePath, vbInformation, "Export Excel"
+    Exit Sub
+Failed:
+    MsgBox "Could not export the reports: " & Err.Description, vbExclamation, "Export Excel"
+End Sub
+
+Public Sub ExportFilteredExcel(ByVal filePath As String)
+    On Error GoTo Failed
+    Dim database As DAO.database, exportQuery As DAO.QueryDef
+    Dim queryName As String, columns As String, suffix As Long, failure As String, failureNumber As Long
+    If Len(Dir$(filePath, vbNormal Or vbReadOnly Or vbHidden Or vbSystem)) > 0 Then Err.Raise 58
+    columns = "ReportID AS [ID], ReportDate AS [Report Date], JalaliDate AS [Jalali Date], " & _
+        "LocationTag AS [Location], DepartmentName AS [Department], [Description], ProjectName AS [Project], " & _
+        "ActualStart AS [Actual Start], PriorityName AS [Priority], [Progress], ActionList AS [Action List], " & _
+        "WorkOrderNumber AS [Work Order], PermitNumber AS [Permit]"
+    Set database = CurrentDb
+    Do
+        suffix = suffix + 1
+        Err.Clear
+        On Error Resume Next
+        Set exportQuery = database.CreateQueryDef("Filtered Reports " & suffix, PrintReportSql(columns))
+        failureNumber = Err.Number
+        failure = Err.Description
+        On Error GoTo Failed
+        If failureNumber <> 3012 Then Exit Do
+    Loop
+    If failureNumber <> 0 Then Err.Raise failureNumber, , failure
+    queryName = exportQuery.Name
+    exportQuery.Close
+    DoCmd.TransferSpreadsheet acExport, acSpreadsheetTypeExcel12Xml, queryName, filePath, True
+    database.QueryDefs.Delete queryName
+    Exit Sub
+Failed:
+    failureNumber = Err.Number
+    failure = Err.Description
+    On Error Resume Next
+    If Len(queryName) <> 0 Then database.QueryDefs.Delete queryName
+    On Error GoTo 0
+    Err.Raise failureNumber, , failure
+End Sub
+
+
+Private Sub PositionGridAtRight()
+    Dim formWindow As LongPtr, child As LongPtr
+    Dim className As String, area As GridWindowRect, info As GridScrollInfo
+    Dim endpoint As Long
+    formWindow = Me.subReports.Form.Hwnd
+    child = GetWindow(formWindow, FirstChild)
+    Do While child <> 0
+        className = String$(40, vbNullChar)
+        If left$(className, GetClassName(child, StrPtr(className), Len(className))) = "NUIScrollbar" Then
+            If GetClientRect(child, area) <> 0 And area.right > area.bottom Then
+                info.cbSize = LenB(info)
+                info.mask = ScrollRangePagePosition
+                If GetScrollInfo(child, ScrollBarControl, info) <> 0 And info.page > 0 Then
+                    endpoint = info.maximum - info.page
+                    If Me.subReports.Form.CurrentView = 2 Then endpoint = endpoint + 1
+                    If endpoint > info.minimum And endpoint <> info.position Then
+                        SendMessage formWindow, HorizontalScroll, CLngPtr(endpoint) * 65536 + ThumbPosition, child
+                    End If
+                End If
+                Exit Sub
+            End If
+        End If
+        child = GetWindow(child, NextSibling)
+    Loop
+End Sub
